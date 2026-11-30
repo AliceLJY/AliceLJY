@@ -2,14 +2,14 @@
   "stats": {
     "public_active": 28,
     "public_retired": 18,
-    "merged_prs": 147,
+    "merged_prs": 165,
     "merged_prs_elsewhere": 104,
-    "playground_games": 30,
-    "playground_exhibits": 19,
+    "playground_games": 33,
+    "playground_exhibits": 24,
     "playground_behind": 6,
     "playground_tools": 2,
     "for_loops": 0,
-    "as_of": "2026-11-23"
+    "as_of": "2026-11-30"
   },
   "now": [
     [

@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">Every repo here began as a conversation — first with Claude, now with a whole crew.</h3>
-<p align="center">Medical background → cultural-sector day job → self-taught AI workflow builder<br/>Can't write a for-loop. 46 public repos anyway. All born from conversations in Chinese.</p>
+<p align="center">Medical background → cultural-sector day job → self-taught AI workflow builder<br/>Can't write a for-loop. 46 own public repos (28 active + 18 archived) anyway. All born from conversations in Chinese.</p>
 
 <p align="center">
   <a href="README_CN.md"><img src="https://img.shields.io/badge/中文版-read_in_Chinese-FF6B9D?style=for-the-badge" alt="中文版" /></a>
@@ -34,7 +34,7 @@
   <img src="assets/headings/now-en-light.svg" alt="Who's on shift right now" width="100%">
 </picture>
 
-<img src="assets/now-en.svg" alt="Who is on shift: owner — whoever I'm talking to, usually Claude Code; reviewers — Kimi, AGY, Codex; code review — Kimi plus fresh Claude subagents; judgement — AGY; images — ChatGPT on the web, Gemini as backup; night shift — Telegram bridges and E-twin; Discord bots — 0" width="100%">
+<img src="assets/now-en.svg" alt="Who is on shift: owner — whoever I'm talking to, usually Claude Code; reviewers — Kimi, AGY; code review — Kimi plus fresh Claude subagents; judgement — AGY; images — Gemini on the web; night shift — Telegram bridges and E-twin; Discord bots — 0" width="100%">
 
 I still can't write a for-loop from memory. Claude doesn't seem to mind.
 
@@ -125,10 +125,10 @@ One rule runs the whole crew: **whoever I'm talking to is the owner.** The owner
 | [mutual-review-room](https://github.com/AliceLJY/mutual-review-room) | Owner-led tmux rooms for persistent multi-model review. You talk to the owner pane; reviewers watch from read-only panes, each in its native session. |
 | [agent-room-cli](https://github.com/AliceLJY/agent-room-cli) | Loopback-first local chat room for humans, Claude Code and Codex, with @-mention routing. |
 | [claude-code-studio](https://github.com/AliceLJY/claude-code-studio) | Several Claude Code sessions working as a team: MCP messaging, task tracking, tmux/Zellij auto-wake. Official Teams? Built mine first. |
-| [trio-handoff](https://github.com/AliceLJY/trio-handoff) | Evidence-rich handoff bundles for Claude Code ⇄ Codex review. Rested for a week in October while Codex was off the roster; back in use now, alongside the mutual-review flow. |
+| [trio-handoff](https://github.com/AliceLJY/trio-handoff) | Evidence-rich handoff bundles for Claude Code ⇄ Codex review. Paused since December while Codex is off the roster; the repo stays, and reviews go through the mutual-review flow instead. |
 | [workflow-orchestrator](https://github.com/AliceLJY/workflow-orchestrator) | Design record: how natural-language workflow orchestration evolved, and where each idea lives now. |
 | ensemble *(private)* | The crew playbook: who's good at what, and when to call whom. The protocol doesn't care who's in the room — each member gets one page. |
-| consult-gpt *(private)* | Drives ChatGPT on the web. These days it's mostly the drawing desk: prompt in, picture out. It can still carry a question over when I ask, and I read every word before it goes. |
+| consult-gpt *(private)* | Drives ChatGPT on the web. Paused since December; drawing now goes through Gemini. It used to be the drawing desk (prompt in, picture out) and could carry a question over when I asked. |
 
 </details>
 
@@ -145,7 +145,7 @@ It forgot my name once. I took that personally. Now there are three tiers: **dis
 | hippo-wiki *(private)* | A 1,300+ page research wiki in Obsidian — concepts, papers, sources, borrow audits. Cold reference knowledge next to RecallNest's hot memory. |
 | hippo-mcp *(private)* | Read-only retrieval server over that wiki. A library nobody can query is just a warehouse. |
 | [deja-vu](https://github.com/vshulcz/deja-vu) *(upstream, not mine)* | Indexes past sessions from every AI tool on the machine. I'm a contributor with 8 merged PRs, not the author. |
-| cc-ebook-fetcher *(private)* | Book-wishlist fetcher for macOS. Fail-closed on attribution; delivers into the ebook library the writing side quotes from. |
+| cc-ebook-fetcher *(private)* | Book-wishlist fetcher for macOS. Fail-closed on attribution; delivers into the ebook library the writing side quotes from. *(Retired — no longer the library's upstream.)* |
 
 </details>
 
@@ -193,7 +193,7 @@ Memory is know-*what*. This layer is know-*how*: recipes, methods and skills the
 | | |
 |---|---|
 | [slidesmith](https://github.com/AliceLJY/slidesmith) | HTML slides → editable PowerPoint objects, with a screenshot fallback for layouts it can't convert. |
-| [slidesmith-vision](https://github.com/AliceLJY/slidesmith-vision) | Validated visual slide specs → SlideSmith-ready HTML, local images inlined. |
+| [slidesmith-vision](https://github.com/AliceLJY/slidesmith-vision) | Validated visual slide specs → SlideSmith-ready HTML, local images inlined. *(Archived.)* |
 
 **Apps** — screenshots in, structure out
 
@@ -271,7 +271,7 @@ A full year before the rest. A non-coder's first "I made a thing." We don't talk
 |---|---|---|
 | 🧠 Memory | `memory-lancedb-pro` | **recallnest** — mine; sparked by an idea, then went its own way · + babel-memory · hippo · a contributor seat at deja-vu |
 | 🌉 Remote | `cc-shell` → `cc-genius` · `telegram-cli-bridge` | **AgentDeck** · **telegram-ai-bridge** + **tg-bridge-channel** |
-| 🤝 Multi-agent | `claude-code-studio` — the "let a few CCs talk to each other" spark | `agent-room-cli` · `duo` *(retired Jun 2026)* · `trio-handoff` *(paused a week in Oct 2026, back in use)* → **owner model** + mutual review with Kimi, AGY and Codex (Grok sat in for a season), engineered as **mutual-review-room** |
+| 🤝 Multi-agent | `claude-code-studio` — the "let a few CCs talk to each other" spark | `agent-room-cli` · `duo` *(retired Jun 2026)* · `trio-handoff` *(paused since Dec 2026)* → **owner model** + mutual review with Kimi and AGY (Codex retired Dec 2026; Grok sat in for a season), engineered as **mutual-review-room** |
 | 🎯 Workflow | `workflow-orchestrator` + 3 pipeline skills | **/trio** → **ensemble**, the crew playbook |
 | 🗃️ Prompts | a "prompt lab" folder *(Apr 2026)* | **the Arsenal** — 238 recipes, 16 purpose indexes, a daily scout and a bouncer |
 | ☁️ OpenClaw era | `openclaw-worker` · `cli-bridge` · `a2a-gateway` · `cli-pipeline` · `mas-guide` | Evolved into Hermes + [openclaw-tunnel](https://github.com/AliceLJY/openclaw-tunnel); **this project line retired 2026-09-14**. My related repositories are archived; earlier archive dates remain part of their history. |

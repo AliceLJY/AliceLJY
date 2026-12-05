@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">这里每一个仓库，都从对话开始——最早是 Claude，现在是一整个班子。</h3>
-<p align="center">医学出身 → 文化口工作 → 自学成才的 AI 工作流搭建者<br/>不会写 for 循环。46 个公开仓库全部诞生于中文对话。</p>
+<p align="center">医学出身 → 文化口工作 → 自学成才的 AI 工作流搭建者<br/>不会写 for 循环。46 个自有公开仓库（28 活跃 + 18 归档）全部诞生于中文对话。</p>
 
 <p align="center">
   <a href="README.md"><img src="https://img.shields.io/badge/English-read_in_English-FF6B9D?style=for-the-badge" alt="English" /></a>
@@ -34,7 +34,7 @@
   <img src="assets/headings/now-zh-light.svg" alt="现在谁在当班" width="100%">
 </picture>
 
-<img src="assets/now-zh.svg" alt="现在谁在当班：owner——当前跟我对话的那位，通常是 Claude Code；reviewers——Kimi、AGY、Codex；代码审查——Kimi 加新开的 Claude 子 agent；纯判断——AGY；出图——网页版 ChatGPT，Gemini 兜底；夜班——Telegram 桥和 E-twin；Discord bot——0" width="100%">
+<img src="assets/now-zh.svg" alt="现在谁在当班：owner——当前跟我对话的那位，通常是 Claude Code；reviewers——Kimi、AGY；代码审查——Kimi 加新开的 Claude 子 agent；纯判断——AGY；出图——网页版 Gemini；夜班——Telegram 桥和 E-twin；Discord bot——0" width="100%">
 
 至今不会手写 for 循环。Claude 表示无所谓。
 
@@ -125,10 +125,10 @@
 | [mutual-review-room](https://github.com/AliceLJY/mutual-review-room) | owner 带队的 tmux 互审房间。你只跟 owner 窗格说话，reviewer 在只读窗格旁观，各自保持原生会话。 |
 | [agent-room-cli](https://github.com/AliceLJY/agent-room-cli) | 默认只监听本机的 CLI 聊天室，人类、Claude Code、Codex 同屋，@ 谁谁回。 |
 | [claude-code-studio](https://github.com/AliceLJY/claude-code-studio) | 让几个 Claude Code 会话组队干活：MCP 传话、任务追踪、tmux/Zellij 自动唤醒。官方 Teams？我先做的。 |
-| [trio-handoff](https://github.com/AliceLJY/trio-handoff) | Claude Code ⇄ Codex 互审用的证据交接包。10 月 Codex 离队那一周它歇过，现在跟 mutual-review 流程一起照常用。 |
+| [trio-handoff](https://github.com/AliceLJY/trio-handoff) | Claude Code ⇄ Codex 互审用的证据交接包。Codex 12 月起不在班，它随之搁置、仓库保留，互审改走 mutual-review 流程。 |
 | [workflow-orchestrator](https://github.com/AliceLJY/workflow-orchestrator) | 设计记录：自然语言 workflow 编排的思路怎么演变，每个想法现在落在哪儿。 |
 | ensemble *(私有)* | 班子的协作手册：谁擅长什么、什么时候该叫谁。协议本身不认人，每个成员各写一页。 |
-| consult-gpt *(私有)* | 驱动网页版 ChatGPT。现在主要当画图台：提示词进，图片出。我点名的时候它也还能把问题送过去，发出去的每个字我都先过目。 |
+| consult-gpt *(私有)* | 驱动网页版 ChatGPT。12 月起已停用，画图改走 Gemini。它原先当画图台（提示词进，图片出），我点名时也能把问题送过去。 |
 
 </details>
 
@@ -145,7 +145,7 @@
 | hippo-wiki *(私有)* | 1,300+ 页的 Obsidian 研究知识库——概念、论文、信源、借鉴审计。冷知识，和 RecallNest 的热记忆互补。 |
 | hippo-mcp *(私有)* | 架在这个库上的只读检索服务。库再全，查不出来就只是个仓库。 |
 | [deja-vu](https://github.com/vshulcz/deja-vu) *(上游项目，不是我的)* | 给本机所有 AI 工具的历史会话建索引。我是贡献者，合进去 8 个 PR，不是作者。 |
-| cc-ebook-fetcher *(私有)* | macOS 上的书单抓取器。来源存疑就不下载，抓到的书投进电子书库，写作那边引书就从这里取。 |
+| cc-ebook-fetcher *(私有)* | macOS 上的书单抓取器。来源存疑就不下载，抓到的书投进电子书库，写作那边引书就从这里取。*（已退役，不再是书库上游。）* |
 
 </details>
 
@@ -193,7 +193,7 @@
 | | |
 |---|---|
 | [slidesmith](https://github.com/AliceLJY/slidesmith) | HTML slides → 可编辑的 PowerPoint 对象，转不了的版式用截图兜底。 |
-| [slidesmith-vision](https://github.com/AliceLJY/slidesmith-vision) | 校验过的视觉化 slide 规范 → SlideSmith 能直接吃的 HTML，本地图片内联。 |
+| [slidesmith-vision](https://github.com/AliceLJY/slidesmith-vision) | 校验过的视觉化 slide 规范 → SlideSmith 能直接吃的 HTML，本地图片内联。*（已归档。）* |
 
 **应用** —— 截图进，结构出
 
@@ -271,7 +271,7 @@
 |---|---|---|
 | 🧠 记忆 | `memory-lancedb-pro` | **recallnest** —— 我自己的；从一个念头起步，后来走了自己的路 · + babel-memory · hippo · deja-vu 的贡献者席位 |
 | 🌉 远控 | `cc-shell` → `cc-genius` · `telegram-cli-bridge` | **AgentDeck** · **telegram-ai-bridge** + **tg-bridge-channel** |
-| 🤝 多 agent | `claude-code-studio` —— "让几个 CC 互相聊起来"的念头 | `agent-room-cli` · `duo` *(2026-06 退役)* · `trio-handoff` *(2026-10 停过一周，已恢复)* → **owner 模型** + Kimi、AGY、Codex 互审（Grok 客串过一季），工程化成 **mutual-review-room** |
+| 🤝 多 agent | `claude-code-studio` —— "让几个 CC 互相聊起来"的念头 | `agent-room-cli` · `duo` *(2026-06 退役)* · `trio-handoff` *(2026-12 起搁置)* → **owner 模型** + Kimi、AGY 互审（Codex 2026-12 退场；Grok 客串过一季），工程化成 **mutual-review-room** |
 | 🎯 工作流 | `workflow-orchestrator` + 3 个 pipeline skill | **/trio** → **ensemble** 班子协作手册 |
 | 🗃️ 提示词 | 一个「prompt 实验室」文件夹 *(2026-04)* | **弹药库** —— 238 个配方、16 份用途索引、每日侦察兵和门口保安 |
 | ☁️ OpenClaw 时代 | `openclaw-worker` · `cli-bridge` · `a2a-gateway` · `cli-pipeline` · `mas-guide` | 后来演进为 Hermes + [openclaw-tunnel](https://github.com/AliceLJY/openclaw-tunnel)；**整条项目线于 2026-09-14 退役**。我的相关仓库已归档，此前归档的项目保留各自历史时间。 |

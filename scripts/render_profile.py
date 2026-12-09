@@ -9,12 +9,17 @@ Writes into assets/:
   empire-{en,zh}-{light,dark}.svg   the six-layer map with a flowing feedback loop
   showcase/<slug>-{en,zh}.svg       playground cards, built from showcase/<slug>.jpg
 
-Standard library only. Every animation starts from a hidden state and ends
-visible, so turning animations off (prefers-reduced-motion) still shows everything.
+Standard library only. Every card is complete at rest: the loops only add motion on top of the
+finished picture (a row nods, a bar recharges, a dot pings down the rail), and every keyframe set
+starts and ends at that resting state. So a visitor who scrolls down late, a screenshot taken at any
+moment, or prefers-reduced-motion all see the whole card. (Until 2026-12-10 the cards played once
+from a hidden state, and a page screenshot could catch them half-built.)
 """
 import base64
 import json
+import math
 import re
+import zlib
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -48,6 +53,66 @@ def write(name, text):
     path = ASSETS / name
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
+
+
+# ---------------------------------------------------------------- loops
+# Percent of a cycle, so each card can run its own period without the moves stretching.
+def pct(sec, period):
+    return f"{sec / period * 100:.2f}%"
+
+
+def nod(name, period, move="translateY(-4px)"):
+    """One soft nod per cycle: up in 0.32 s, settled by 0.9 s, still for the rest."""
+    return (f"@keyframes {name}{{0%,{pct(0.9, period)},100%{{transform:none}}"
+            f"{pct(0.32, period)}{{transform:{move}}}}}")
+
+
+def charge(name, period):
+    """A bar empties quickly and fills back up, then rests full."""
+    return (f"@keyframes {name}{{0%{{transform:scaleX(1)}}{pct(0.25, period)}{{transform:scaleX(0)}}"
+            f"{pct(1.25, period)},100%{{transform:scaleX(1)}}}}")
+
+
+def ping(name, period):
+    """A ring that is invisible at rest; once per cycle it flashes and spreads out."""
+    return (f"@keyframes {name}{{0%{{transform:scale(1);opacity:0}}{pct(0.1, period)}{{opacity:.85}}"
+            f"{pct(1.3, period)}{{transform:scale(2.6);opacity:0}}100%{{transform:scale(2.6);opacity:0}}}}")
+
+
+# ---------------------------------------------------------------- hand-drawn strokes
+# The same marker stroke as the homepage (aliceljy.github.io script.js): a fixed-seed wobble, so every
+# render is byte-identical and the Monday Action never shows a diff.
+def lcg(seed):
+    state = [seed & 0xFFFFFFFF]
+
+    def rand():
+        state[0] = (state[0] * 1664525 + 1013904223) & 0xFFFFFFFF
+        return state[0] / 4294967296
+    return rand
+
+
+def curve(pts):
+    d = f"M{pts[0][0]:.1f} {pts[0][1]:.1f}"
+    for i in range(len(pts) - 1):
+        p0, p1, p2 = pts[i - 1] if i else pts[i], pts[i], pts[i + 1]
+        p3 = pts[i + 2] if i + 2 < len(pts) else p2
+        d += (f" C{p1[0] + (p2[0] - p0[0]) / 6:.1f} {p1[1] + (p2[1] - p0[1]) / 6:.1f}"
+              f" {p2[0] - (p3[0] - p1[0]) / 6:.1f} {p2[1] - (p3[1] - p1[1]) / 6:.1f} {p2[0]:.1f} {p2[1]:.1f}")
+    return d
+
+
+def rough_underline(x0, x1, y, rand):
+    """Two strokes: out along the word, then back a little lower, sagging slightly like a real pen."""
+    out = []
+    for s in range(2):
+        yy, a, b = y + s * 5, x0 - 4 + rand() * 4, x1 + 2 - rand() * 6
+        pts = []
+        for m in range(7):
+            k = m / 6
+            x = b - (b - a - 6) * k if s else a + (b - a) * k
+            pts.append((x, yy + math.sin(k * math.pi) * (-1.5 if s else 2) + (rand() - 0.5) * 1.6))
+        out.append(curve(pts))
+    return out
 
 
 # ---------------------------------------------------------------- stats
@@ -87,10 +152,10 @@ def stats(data, lang, theme):
             f'</g>')
     body.append(f'<text x="{w / 2}" y="168" text-anchor="middle" font-family="{SANS}" font-size="11.5" '
                 f'fill="{c["muted"]}">{t(foot)}</text>')
-    style = (".tile{animation:up .7s cubic-bezier(.2,.8,.2,1) both}"
-             "@keyframes up{from{opacity:0;transform:translateY(14px)}}"
-             ".bar{transform-box:fill-box;transform-origin:left;animation:grow .9s ease-out both}"
-             "@keyframes grow{from{transform:scaleX(0)}}")
+    # every 9 s the four tiles nod left to right and their colour bars recount
+    style = (".tile{animation:nod 9s ease-in-out infinite}" + nod("nod", 9) +
+             ".bar{transform-box:fill-box;transform-origin:left;animation:charge 9s ease-in-out infinite}"
+             + charge("charge", 9))
     label = " · ".join(f"{n} {l}" for n, l, _, _ in tiles)
     return svg(w, h, "".join(body), style, label)
 
@@ -109,24 +174,27 @@ def now(data, lang):
          f'<circle cx="64" cy="18" r="6" fill="#28C840"/>',
          f'<text x="{w / 2}" y="23" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{muted}">'
          f'~/cabin — the crew</text>',
-         '<clipPath id="type"><rect class="typer" x="52" y="44" width="300" height="30"/></clipPath>',
          f'<text x="28" y="64" font-family="{MONO}" font-size="16" fill="{LIME}">❯</text>',
-         f'<text x="52" y="64" font-family="{MONO}" font-size="16" fill="{ink}" clip-path="url(#type)">{t(cmd)}</text>']
+         f'<text x="52" y="64" font-family="{MONO}" font-size="16" fill="{ink}">{t(cmd)}</text>']
     for i, (key, en, zh) in enumerate(rows):
         y = top + i * lh + 10
-        d = 1.9 + i * 0.32
-        b.append(f'<g class="row" style="animation-delay:{d:.2f}s">'
+        d = 0.6 + i * 0.42
+        col = cols[i % len(cols)]
+        # roll call: each crew line lights up in turn, then the terminal rests
+        b.append(f'<rect class="hi" x="24" y="{y - 20}" width="{w - 48}" height="{lh - 2}" rx="6" fill="{col}" '
+                 f'opacity="0" style="animation-delay:{d:.2f}s"/>'
+                 f'<g class="row" style="animation-delay:{d:.2f}s">'
                  f'<text x="40" y="{y}" font-family="{MONO}" font-size="15" font-weight="700" '
-                 f'fill="{cols[i % len(cols)]}">{t(key)}</text>'
+                 f'fill="{col}">{t(key)}</text>'
                  f'<text x="196" y="{y}" font-family="{MONO}" font-size="15" fill="{ink}">'
                  f'{t(en if lang == "en" else zh)}</text></g>')
     end = top + len(rows) * lh + 16
     b.append(f'<text x="28" y="{end}" font-family="{MONO}" font-size="16" fill="{LIME}">❯</text>'
              f'<rect class="cursor" x="52" y="{end - 15}" width="10" height="19" fill="{ink}"/>')
-    steps = len(cmd)
-    style = (f".typer{{transform-box:fill-box;transform-origin:left;animation:type 1.4s steps({steps}) .3s both}}"
-             "@keyframes type{from{transform:scaleX(0)}}"
-             ".row{animation:in .45s ease-out both}@keyframes in{from{opacity:0;transform:translateX(-8px)}}"
+    p = 12
+    style = (f".hi{{animation:call {p}s ease-out infinite}}"
+             f"@keyframes call{{0%,100%{{opacity:0}}{pct(0.15, p)}{{opacity:.28}}{pct(1.5, p)}{{opacity:0}}}}"
+             f".row{{animation:nod {p}s ease-in-out infinite}}" + nod("nod", p, "translateX(5px)") +
              ".cursor{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}")
     label = "; ".join(f"{k}: {en if lang == 'en' else zh}" for k, en, zh in rows)
     return svg(w, h, "".join(b), style, label)
@@ -177,8 +245,7 @@ def empire(data, lang, theme):
              f'<line x1="40" y1="{gy + 6}" x2="{w - 40}" y2="{gy + 6}" stroke="{c["line"]}" stroke-width="2"/>')
     num, name, q_en, s_en, q_zh, s_zh = e["layers"][5]
     b.append(card(40, gy + 22, w - 80, ch, num, name, q_zh if zh else q_en, s_zh if zh else s_en, cols[num], c, 0.95))
-    style = (".card{animation:up .7s cubic-bezier(.2,.8,.2,1) both}"
-             "@keyframes up{from{opacity:0;transform:translateY(12px)}}"
+    style = (".card{animation:nod 10s ease-in-out infinite}" + nod("nod", 10, "translateY(-3px)") +
              ".flow{animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}")
     label = "; ".join(f"{l[0]} {l[1]}: {l[4] if zh else l[2]}" for l in e["layers"])
     return svg(w, 664, "".join(b), style, label)
@@ -263,8 +330,6 @@ def tspans(lines, x, y, lh):
 
 
 PALETTE = [PINK, ORANGE, PURPLE, LIME, BLUE, YELLOW, "#22D3EE"]
-FADE = ("@keyframes up{from{opacity:0;transform:translateY(12px)}}"
-        "@keyframes left{from{opacity:0;transform:translateX(-14px)}}")
 
 
 def tint(col, theme):
@@ -278,15 +343,23 @@ def heading(data, key, lang, theme):
     title = en if lang == "en" else zh
     tw = text_width(title, 26, True)
     w, h = 880, 64
-    wave = " ".join(f"q {9} {-6 if i % 2 else 6} 18 0" for i in range(int((tw + 20) / 18) + 1))
+    seed = zlib.crc32(key.encode())  # fixed per heading: the same wobble on every render
+    strokes = rough_underline(62, 62 + tw, 49, lcg(seed))
+    p = 9 + seed % 5  # 9–13 s, so the seven headings never redraw in step
+    ink = "".join(f'<path class="ink" d="{d}" fill="none" stroke="{col}" stroke-width="{3.4 - k * 0.8:.1f}" '
+                  f'stroke-linecap="round" pathLength="100" style="animation-delay:{-0.78 * p + k * 0.35:.2f}s"/>'
+                  for k, d in enumerate(strokes))
     body = (f'<circle cx="26" cy="30" r="22" fill="{tint(col, theme)}"/>'
             f'<text x="26" y="39" text-anchor="middle" font-size="24">{icon}</text>'
             f'<text x="62" y="39" font-family="{SANS}" font-size="26" font-weight="800" fill="{c["ink"]}">{t(title)}</text>'
-            f'<path class="ink" d="M60 54 {wave}" fill="none" stroke="{col}" stroke-width="4" stroke-linecap="round" '
-            f'pathLength="100"/>'
+            + ink +
             f'<circle class="spark" cx="{min(w - 20, 76 + tw + 18)}" cy="20" r="4" fill="{col}"/>'
             f'<circle class="spark s2" cx="{min(w - 12, 76 + tw + 30)}" cy="32" r="2.5" fill="{col}"/>')
-    style = (".ink{stroke-dasharray:100;animation:draw 1.1s ease-out .2s both}@keyframes draw{from{stroke-dashoffset:100}}"
+    # at rest: drawn. Each cycle the pen lifts (fade), then draws the line again, and holds it.
+    # The negative delay puts the first redraw right at load.
+    style = (f".ink{{stroke-dasharray:100;animation:draw {p}s ease-in-out infinite}}"
+             f"@keyframes draw{{0%,70%{{stroke-dashoffset:0;opacity:1}}75%{{stroke-dashoffset:0;opacity:0}}"
+             f"76%{{stroke-dashoffset:100;opacity:1}}{78 + 1.1 / p * 100:.2f}%,100%{{stroke-dashoffset:0;opacity:1}}}}"
              ".spark{animation:tw 2.4s ease-in-out infinite}.s2{animation-delay:1.2s}"
              "@keyframes tw{50%{opacity:.15}}")
     return svg(w, h, body, style, title)
@@ -303,7 +376,7 @@ def timeline(data, lang, theme):
         lines = wrap(s_zh if zh else s_en, fs, tw_)
         hh = max(52, len(lines) * lh + 26)
         last = i == len(rows) - 1
-        d = 0.1 + i * 0.12
+        d = 0.3 + i * 0.3
         parts.append(
             f'<g class="row" style="animation-delay:{d:.2f}s">'
             f'<rect x="{x0 + 34}" y="{y}" width="{w - x0 - 40}" height="{hh}" rx="14" fill="{c["card"]}" stroke="{c["line"]}"/>'
@@ -312,7 +385,9 @@ def timeline(data, lang, theme):
             f'font-weight="800" fill="#FFFFFF">{t(m_zh if zh else m_en)}</text>'
             f'<text font-family="{SANS}" font-size="{fs}" fill="{c["ink"]}">{tspans(lines, tx, y + 32, lh)}</text>'
             f'<circle cx="{x0}" cy="{y + 27}" r="{9 if last else 7}" fill="{col}" stroke="{c["bg"]}" stroke-width="3"/>'
-            + (f'<circle class="pulse" cx="{x0}" cy="{y + 27}" r="9" fill="none" stroke="{col}" stroke-width="2"/>' if last else "")
+            + (f'<circle class="pulse" cx="{x0}" cy="{y + 27}" r="9" fill="none" stroke="{col}" stroke-width="2"/>' if last else
+               f'<circle class="ping" cx="{x0}" cy="{y + 27}" r="7" fill="none" stroke="{col}" stroke-width="2" opacity="0" '
+               f'style="animation-delay:{d:.2f}s"/>')
             + '</g>')
         y += hh + 12
     h = y + 2
@@ -320,7 +395,8 @@ def timeline(data, lang, theme):
             + "".join(f'<stop offset="{k / 6:.2f}" stop-color="{PALETTE[k]}"/>' for k in range(7)) + '</linearGradient>')
     body = (f'<defs>{rail}</defs><rect x="{x0 - 2}" y="20" width="4" height="{h - 40}" rx="2" fill="url(#rail)" opacity=".7"/>'
             + "".join(parts))
-    style = (".row{animation:left .6s cubic-bezier(.2,.8,.2,1) both}" + FADE +
+    style = (".row{animation:nod 11s ease-in-out infinite}" + nod("nod", 11, "translateX(4px)") +
+             ".ping{transform-box:fill-box;transform-origin:center;animation:ping 11s ease-out infinite}" + ping("ping", 11) +
              ".pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}"
              "@keyframes pulse{from{transform:scale(1);opacity:.9}to{transform:scale(2.4);opacity:0}}")
     label = " · ".join(r[2] if zh else r[0] for r in rows)
@@ -375,9 +451,8 @@ def human(data, lang, theme):
             f'<line x1="44" y1="{bottom + 6}" x2="{w - 44}" y2="{bottom + 6}" stroke="{c["line"]}" stroke-dasharray="4 6"/>'
             f'<text font-family="{SANS}" font-size="15" font-style="italic" font-weight="600" fill="{ORANGE}" '
             f'text-anchor="middle">{tspans(mlines, w / 2, bottom + 38, 22)}</text>')
-    style = (".row{animation:left .5s ease-out both}" + FADE +
-             ".bar{transform-box:fill-box;transform-origin:left;animation:grow 1s cubic-bezier(.2,.8,.2,1) both}"
-             "@keyframes grow{from{transform:scaleX(0)}}"
+    style = (".row{animation:nod 12s ease-in-out infinite}" + nod("nod", 12, "translateX(4px)") +
+             ".bar{transform-box:fill-box;transform-origin:left;animation:charge 12s ease-in-out infinite}" + charge("charge", 12) +
              ".ring{animation:spin 18s linear infinite}@keyframes spin{to{stroke-dashoffset:-170}}")
     label = "; ".join(f"{r[2] if zh else r[0]}: {r[3] if zh else r[1]}" for r in rows)
     return svg(w, h, body, style, label)
@@ -408,7 +483,7 @@ def stack(data, lang, theme):
             f'{tspans(llines, 20, mid - (len(llines) - 1) * 9.5 + 5, 19)}</text>'
             + "".join(f'<line class="strike" x1="18" y1="{mid - (len(llines) - 1) * 9.5 + k * 19:.1f}" '
                       f'x2="{22 + min(ltw, text_width(l, 14))}" y2="{mid - (len(llines) - 1) * 9.5 + k * 19:.1f}" '
-                      f'stroke="{PINK}" stroke-width="2" style="animation-delay:{d + 0.35:.2f}s"/>'
+                      f'stroke="{PINK}" stroke-width="2"/>'
                       for k, l in enumerate(llines)) +
             f'<rect x="{rx}" y="{y}" width="{rw}" height="{hh}" rx="14" fill="{tint(col, theme)}"/>'
             f'<path d="M{rx} {mid - 7} l-9 7 l9 7z" fill="{tint(col, theme)}"/>'
@@ -416,9 +491,7 @@ def stack(data, lang, theme):
             f'<text font-family="{SANS}" font-size="{fs}" fill="{c["ink"]}">'
             f'{tspans(lines, rx + 20, y + 14 + (hh - len(lines) * lh) / 2 + 2, lh)}</text></g>')
         y += hh + 10
-    style = (".row{animation:up .5s ease-out both}" + FADE +
-             ".strike{transform-box:fill-box;transform-origin:left;animation:grow .5s ease-out both}"
-             "@keyframes grow{from{transform:scaleX(0)}}")
+    style = ".row{animation:nod 12s ease-in-out infinite}" + nod("nod", 12, "translateX(4px)")
     label = "; ".join(f"{r[2] if zh else r[0]} → {r[3] if zh else r[1]}" for r in rows)
     return svg(w, y + 4, "".join(parts), style, label)
 
@@ -467,7 +540,7 @@ def pipeline(data, lang, theme):
     rail = (f'<line x1="{nx + 70}" y1="{centers[0]}" x2="{nx + 70}" y2="{centers[-1]}" stroke="{c["line"]}" stroke-width="4"/>'
             f'<line class="flow" x1="{nx + 70}" y1="{centers[0]}" x2="{nx + 70}" y2="{centers[-1]}" stroke="{c["muted"]}" '
             f'stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round"/>')
-    style = (".row{animation:up .6s ease-out both}" + FADE +
+    style = (".row{animation:nod 10s ease-in-out infinite}" + nod("nod", 10, "translateX(5px)") +
              ".flow{animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}")
     label = " → ".join(s[2] if zh else s[0] for s in data["arsenal_stages"])
     return svg(w, y, rail + "".join(parts), style, label)
@@ -500,7 +573,7 @@ def numbers(data, lang, theme):
     parts.append(f'<text x="{w / 2}" y="{h - 2}" text-anchor="middle" font-family="{SANS}" font-size="11.5" '
                  f'fill="{c["muted"]}">{t(foot)}</text>')
     label = "; ".join(f"{r[2] if zh else r[0]}: {r[3] if zh else r[1]}" for r in rows)
-    return svg(w, h, "".join(parts), ".row{animation:up .6s ease-out both}" + FADE, label)
+    return svg(w, h, "".join(parts), ".row{animation:nod 10s ease-in-out infinite}" + nod("nod", 10), label)
 
 
 def rules(data, lang, theme):
@@ -534,7 +607,7 @@ def rules(data, lang, theme):
                          f'{tspans(bl, x + 58, y + 32 + len(tl) * 22 + 4, 20)}</text></g>')
         y += hh + gap
     label = "; ".join(r[2] if zh else r[0] for r in items)
-    return svg(w, y, "".join(parts), ".row{animation:up .6s ease-out both}" + FADE, label)
+    return svg(w, y, "".join(parts), ".row{animation:nod 12s ease-in-out infinite}" + nod("nod", 12), label)
 
 
 # ---------------------------------------------------------------- phone text

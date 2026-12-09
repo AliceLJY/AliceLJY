@@ -4,6 +4,7 @@
 
 <h3 align="center">Every repo here began as a conversation — first with Claude, now with a whole crew.</h3>
 <p align="center">Medical background → cultural-sector day job → self-taught AI workflow builder<br/>Can't write a for-loop. 46 own public repos (28 active + 18 archived) anyway. All born from conversations in Chinese.</p>
+<p align="center"><b>What I can do:</b> build multi-AI workflows with a shared memory, turn cultural subjects into small things you can play, and write up what I've read and tripped over so others can use it.</p>
 
 <p align="center">
   <a href="README_CN.md"><img src="https://img.shields.io/badge/中文版-read_in_Chinese-FF6B9D?style=for-the-badge" alt="中文版" /></a>

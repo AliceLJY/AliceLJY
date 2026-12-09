@@ -4,6 +4,7 @@
 
 <h3 align="center">这里每一个仓库，都从对话开始——最早是 Claude，现在是一整个班子。</h3>
 <p align="center">医学出身 → 文化口工作 → 自学成才的 AI 工作流搭建者<br/>不会写 for 循环。46 个自有公开仓库（28 活跃 + 18 归档）全部诞生于中文对话。</p>
+<p align="center"><b>我能做的：</b>搭多 AI 协作的工作流和共享记忆，把文化题材做成能玩的小作品，把读过、踩过的理成别人也能用的做法。</p>
 
 <p align="center">
   <a href="README.md"><img src="https://img.shields.io/badge/English-read_in_English-FF6B9D?style=for-the-badge" alt="English" /></a>

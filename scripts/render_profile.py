@@ -734,6 +734,9 @@ def fill_readme(data, lang):
             continue  # a README without the markers is left alone
         block = f"\n<details>\n<summary>{TEXT_LABEL[lang]}</summary>\n\n{body(data, lang)}\n\n</details>\n"
         s = s[:i + len(start)] + block + s[j:]
+    # GitHub folds an <a name> anchor and a <picture> on the next line into one paragraph and strips the
+    # <source>/<img> (the dark heading fell back to the light one until 2026-12-10). Keep a blank line between.
+    s = re.sub(r'(<a name="[^"]*"></a>)\n(<picture>)', r'\1\n\n\2', s)
     path.write_text(s, encoding="utf-8")
 
 

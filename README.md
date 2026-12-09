@@ -10,7 +10,7 @@
   <a href="README_CN.md"><img src="https://img.shields.io/badge/中文版-read_in_Chinese-FF6B9D?style=for-the-badge" alt="中文版" /></a>
   <a href="https://aliceljy.github.io"><img src="https://img.shields.io/badge/home-aliceljy.github.io-3B82F6?style=for-the-badge" alt="homepage" /></a>
   <a href="https://aliceljy.github.io/playground/"><img src="https://img.shields.io/badge/play-playground-84CC16?style=for-the-badge" alt="playground" /></a>
-  <a href="#videos"><img src="https://img.shields.io/badge/Videos-watch_the_shorts-FF0000?style=for-the-badge" alt="Videos" /></a>
+  <a href="https://www.youtube.com/@aliceljy_hahaha"><img src="https://img.shields.io/badge/Videos-watch_the_shorts-FF0000?style=for-the-badge" alt="Videos" /></a>
 </p>
 
 <picture>

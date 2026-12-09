@@ -125,6 +125,7 @@ I still can't write a for-loop from memory. Claude doesn't seem to mind.
 
 Nobody asked for these, which is the point. The [playground](https://aliceljy.github.io/playground/) has a whole shelf of them; here are six.
 
+<!-- showcase -->
 <table>
 <tr>
 <td width="50%"><a href="https://aliceljy.github.io/playground/lumao/"><img src="assets/showcase/lumao-en.svg" alt="Fur All Over My Hand" width="100%"></a></td>
@@ -143,6 +144,7 @@ Nobody asked for these, which is the point. The [playground](https://aliceljy.gi
 <td width="50%"><a href="https://aliceljy.github.io/playground/sky-citadel/"><img src="assets/showcase/sky-citadel-en.svg" alt="Sky Citadel" width="100%"></a></td>
 </tr>
 </table>
+<!-- /showcase -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/headings/empire-en-dark.svg">

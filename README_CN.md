@@ -125,6 +125,7 @@
 
 没人要求做这些，这正是重点。[playground](https://aliceljy.github.io/playground/) 里还有一整架，这里先放六个。
 
+<!-- showcase -->
 <table>
 <tr>
 <td width="50%"><a href="https://aliceljy.github.io/playground/lumao/"><img src="assets/showcase/lumao-zh.svg" alt="撸猫撸了一手毛" width="100%"></a></td>
@@ -143,6 +144,7 @@
 <td width="50%"><a href="https://aliceljy.github.io/playground/sky-citadel/"><img src="assets/showcase/sky-citadel-zh.svg" alt="浮空之城" width="100%"></a></td>
 </tr>
 </table>
+<!-- /showcase -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/headings/empire-zh-dark.svg">

@@ -565,9 +565,22 @@ def text_stack(data, lang):
     return "\n".join(out)
 
 
+def showcase_table(data, lang):
+    rows = []
+    for k in range(0, len(data["showcase"]), 2):
+        cells = "".join(f'<td width="50%"><a href="{x["url"]}"><img src="assets/showcase/{x["slug"]}-{lang}.svg" '
+                        f'alt="{x["en" if lang == "en" else "zh"]}" width="100%"></a></td>\n' for x in data["showcase"][k:k + 2])
+        rows.append("<tr>\n" + cells + "</tr>\n")
+    return "<table>\n" + "".join(rows) + "</table>"
+
+
 def fill_readme(data, lang):
     path = ROOT / ("README.md" if lang == "en" else "README_CN.md")
     s = path.read_text(encoding="utf-8")
+    # The playground picks: the table between these markers is written from profile.json's showcase list.
+    i, j = s.find("<!-- showcase -->"), s.find("<!-- /showcase -->")
+    if 0 <= i < j:
+        s = s[:i + len("<!-- showcase -->")] + "\n" + showcase_table(data, lang) + "\n" + s[j:]
     for key, body in (("now", text_now), ("timeline", text_timeline), ("stack", text_stack)):
         start, end = f"<!-- text:{key} -->", f"<!-- /text:{key} -->"
         i, j = s.find(start), s.find(end)

@@ -294,6 +294,7 @@
 </details>
 
 <a name="聚光灯弹药库"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/headings/arsenal-zh-dark.svg">
   <img src="assets/headings/arsenal-zh-light.svg" alt="聚光灯：弹药库" width="100%">

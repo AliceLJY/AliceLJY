@@ -294,6 +294,7 @@ Private on purpose. Nobody visits a building for its foundations, but nothing st
 </details>
 
 <a name="spotlight-the-prompt-arsenal"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/headings/arsenal-en-dark.svg">
   <img src="assets/headings/arsenal-en-light.svg" alt="Spotlight: the prompt arsenal" width="100%">

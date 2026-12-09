@@ -29,12 +29,46 @@
   <img src="assets/timeline-zh-light.svg" alt="怎么就一发不可收拾了" width="100%">
 </picture>
 
+<!-- text:timeline -->
+<details>
+<summary>📱 手机上看不清？文字版</summary>
+
+- **2026.01** — 「Claude，帮我写篇公众号文章。」（Claude 桌面版）
+- **2026.02** — 「那就做一个 Bot 吧……」（还在桌面版）
+- **2026.03** — 在终端输了 claude。Claude Code 时代开始。回不去了。
+- **2026.04** — Codex 入场。现在有两个了，它俩互相 review 代码，我在旁边围观。月底阵容达到巅峰，5 个 Bot 同时在跑：AntiBot · 睿智 · AWS-bot · 小试AI · LanceDB Test。
+- **2026.05** — 搞了个「E-twin」——Telegram 上一个数字版的我。有点诡异但很好用。接着是 Hermes 大整合：睿智和小试AI 合并进 Anti，5 个 Bot 收成 3 个，吞吐没掉，零件少了一半。（小试AI 留着当公众号笔名，反正它能活到最后。）
+- **2026.07** — EC2 退役了。为了跑几个 cron 单养一台服务器，实在不划算。3 个变成 2 个。
+- **2026.09** — 14 号，OpenClaw 这一章合上了，我自己的 OpenClaw 相关仓库归档留作记录。一周后 Claude Code 和 Codex 也从 Telegram 桥上撤下，改走官方远程。同月 playground 开张：专门放纯粹因为好玩才做的东西。
+- **2026.10** — Grok 也搬了把椅子，坐上了互审桌。Codex 月中差点走人，最后留下了。我的提示词文件夹长大成了一套正经系统，有前台、有保安（见弹药库）。
+- **2026.11** — Codex 一个月的批量出图把 VPN 月流量吃光了，画图改走网页版 ChatGPT——这也成了它唯一的活儿，纯判断交给 AGY。Grok 的订阅十二月到期，已经在悄悄收拾椅子了。
+
+</details>
+<!-- /text:timeline -->
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/headings/now-zh-dark.svg">
   <img src="assets/headings/now-zh-light.svg" alt="现在谁在当班" width="100%">
 </picture>
 
-<img src="assets/now-zh.svg" alt="现在谁在当班：owner——当前跟我对话的那位，通常是 Claude Code；reviewers——Kimi、AGY；代码审查——Kimi 加新开的 Claude 子 agent；纯判断——AGY；出图——网页版 Gemini；夜班——Telegram 桥和 E-twin；Discord bot——0" width="100%">
+<img src="assets/now-zh.svg" alt="现在谁在当班：owner——当前跟我对话的那位，通常是 Claude Code；reviewers——Kimi、AGY；代码审查——Kimi 加新开的 Claude 子 agent；纯判断——AGY；出图——网页版 Gemini；巡检——Duet 在云端巡检 playground、给各仓补测试；审片——Muse；夜班——Telegram 桥和 E-twin；Discord bot——0" width="100%">
+
+<!-- text:now -->
+<details>
+<summary>📱 手机上看不清？文字版</summary>
+
+- **owner** — 当前跟我对话的那位，通常是 Claude Code
+- **reviewers** — Kimi · AGY——冷读，互相隔离
+- **code review** — Kimi + 新开的 Claude 子 agent，盲审
+- **judgement** — AGY——「这推理到底站不站得住」
+- **images** — 网页版 Gemini
+- **patrol** — Duet——在云端巡检 playground、给各仓补测试，交回 PR
+- **screening** — Muse——成片上线前先看一遍
+- **night shift** — Telegram 桥（Kimi ×2、AGY ×1）· E-twin
+- **discord bots** — 0（巅峰是 5 个。四月的事就别提了。）
+
+</details>
+<!-- /text:now -->
 
 至今不会手写 for 循环。Claude 表示无所谓。
 
@@ -57,6 +91,31 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-zh-dark.svg">
   <img src="assets/stack-zh-light.svg" alt="「技术栈」" width="100%">
 </picture>
+
+<!-- text:stack -->
+<details>
+<summary>📱 手机上看不清？文字版</summary>
+
+| 正经程序员 | 我 |
+|---|---|
+| ~~打开终端~~ | 输入 claude。这就是我的 IDE、Shell 和全部开发环境。 |
+| ~~写代码~~ | 用中文跟 Claude 描述需求。代码它来写。 |
+| ~~调试~~ | 「又双叒叕坏了」+ 甩截图 |
+| ~~git rebase~~ | 「Claude 这啥玩意儿？」 |
+| ~~代码审查~~ | 当前跟我对话的那位当 owner。代码交给 Kimi 和几个新开的 Claude 子 agent 盲审；方案和文章交给 Kimi、AGY，各自关在小黑屋里冷读，最多三轮。我看它们的分歧，最后拍板。 |
+| ~~需要第二意见~~ | 要动手的先交 Kimi，Kimi 额度用完由 AGY 顶上；要纯判断的交给 AGY。Codex 和网页版 ChatGPT 12 月起不在班。 |
+| ~~需要图片~~ | 网页版 Gemini。以前是 Codex 画，直到它的批量出图把 VPN 流量吃光；后来交给网页版 ChatGPT，直到 12 月订阅到期。Gemini 四月被裁、十月返聘、坐过替补席，现在成了唯一拿笔的那位。大家都很体面。 |
+| ~~需要提示词~~ | 「去弹药库找个 XX」——总索引 → 子索引 → 配方，三跳到手，不用翻。 |
+| ~~读报错日志~~ | 「你的逻辑呢？？？」 |
+| ~~版本回滚~~ | 「你自己写的你不认识？？」 |
+| ~~上线部署~~ | 「上次明明好好的！你失忆了吗！！」（它确实失忆了，所以才有了记忆层。） |
+| ~~杀进程~~ | 「辛苦了先歇会儿」（是跟 Claude 说的） |
+| ~~赶进度~~ | 「急什么，用旧版本的人还没跟上呢」 |
+| ~~写 commit message~~ | 「谢谢你陪我熬夜」 |
+| ~~写文档~~ | 哈哈哈哈哈哈哈哈哈（不写的） |
+
+</details>
+<!-- /text:stack -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/headings/fun-zh-dark.svg">
@@ -92,7 +151,7 @@
   <img src="assets/empire-zh-light.svg" alt="CC 帝国六层：1 触达、2 班子、3 记忆、4 弹药、5 工厂，教训流回记忆、好配方流回弹药；底下是 0 地基" width="100%">
 </picture>
 
-<p align="center"><sub>6 层 · 1 个反馈闭环 · 0 个 for 循环 · 点开每一层看详情</sub></p>
+<p align="center"><sub>6 层 · 1 个反馈闭环 · 0 个 for 循环 · 点下面的层名展开详情</sub></p>
 
 <details>
 <summary><b>1 · 触达 — 我在哪儿跟它说话？</b></summary>
@@ -233,6 +292,9 @@
   <img src="assets/headings/arsenal-zh-light.svg" alt="聚光灯：弹药库" width="100%">
 </picture>
 
+<details>
+<summary><b>展开看弹药库</b>：从哪来、怎么把关、怎么取用（流程、数字、馆规）</summary>
+
 四月它还只是一句「这个提示词好看，存一下」。到十月，它有了前台、档案柜、门口的保安，还有一位三跳之内就能帮你找到东西的图书管理员。
 
 <picture>
@@ -253,6 +315,8 @@
 </picture>
 
 **为什么不公开：** 大部分配方改编自其他创作者，有些用的是非商用许可证。把署名记清楚是我的事，替人家二次分发不是我能做主的。所以架子保持私有，方法就摆在这里。
+
+</details>
 
 
 <details>

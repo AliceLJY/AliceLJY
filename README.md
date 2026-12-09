@@ -29,12 +29,46 @@
   <img src="assets/timeline-en-light.svg" alt="How it escalated" width="100%">
 </picture>
 
+<!-- text:timeline -->
+<details>
+<summary>📱 Can't read it on a phone? Plain text</summary>
+
+- **Jan 2026** — "Hey Claude, help me write a WeChat article." (Claude Desktop)
+- **Feb 2026** — "OK maybe just one bot..." (still on Desktop)
+- **Mar 2026** — Typed claude in terminal. Claude Code era begins. No turning back.
+- **Apr 2026** — Codex shows up. Now there are two of them, reviewing each other's code while I watch. By month-end the roster peaks at five bots: AntiBot · 睿智 · AWS-bot · 小试AI · LanceDB Test.
+- **May 2026** — An "E-twin" — a digital me on Telegram. Eerie but useful. Then the Hermes consolidation: 睿智 and 小试AI merge into Anti. Five bots become three, same throughput, half the moving parts. (小试AI stays on as a pen name. It'll outlive us all anyway.)
+- **Jul 2026** — The EC2 goes. Keeping a server alive just to run cron stopped making sense. Three become two.
+- **Sep 2026** — The OpenClaw chapter closes on the 14th; my OpenClaw repos are archived as a record. A week later Claude Code and Codex leave my Telegram bridges for the official Remote Control. Same month, the playground opens: things built purely for fun.
+- **Oct 2026** — Grok pulls up a chair at the review table. Codex nearly left mid-month, then stayed. My prompt folder grows up into a real system with a front desk and a bouncer (see the Arsenal).
+- **Nov 2026** — A month of Codex batch images eats the VPN's monthly traffic, so pictures move to ChatGPT on the web — which is now its only job; judgement calls go to AGY. Grok's subscription runs out in December, so it's quietly packing up its chair.
+
+</details>
+<!-- /text:timeline -->
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/headings/now-en-dark.svg">
   <img src="assets/headings/now-en-light.svg" alt="Who's on shift right now" width="100%">
 </picture>
 
-<img src="assets/now-en.svg" alt="Who is on shift: owner — whoever I'm talking to, usually Claude Code; reviewers — Kimi, AGY; code review — Kimi plus fresh Claude subagents; judgement — AGY; images — Gemini on the web; night shift — Telegram bridges and E-twin; Discord bots — 0" width="100%">
+<img src="assets/now-en.svg" alt="Who is on shift: owner — whoever I'm talking to, usually Claude Code; reviewers — Kimi, AGY; code review — Kimi plus fresh Claude subagents; judgement — AGY; images — Gemini on the web; patrol — Duet, playground patrols and test PRs from the cloud; screening — Muse; night shift — Telegram bridges and E-twin; Discord bots — 0" width="100%">
+
+<!-- text:now -->
+<details>
+<summary>📱 Can't read it on a phone? Plain text</summary>
+
+- **owner** — whoever I'm talking to, usually Claude Code
+- **reviewers** — Kimi · AGY — cold reads, kept apart
+- **code review** — Kimi + fresh Claude subagents, blind
+- **judgement** — AGY — "is this reasoning actually sound?"
+- **images** — Gemini on the web
+- **patrol** — Duet — playground patrols and test PRs, from the cloud
+- **screening** — Muse — watches every cut before it ships
+- **night shift** — Telegram bridges (Kimi ×2, AGY ×1) · E-twin
+- **discord bots** — 0  (peak was 5. we don't talk about April.)
+
+</details>
+<!-- /text:now -->
 
 I still can't write a for-loop from memory. Claude doesn't seem to mind.
 
@@ -57,6 +91,31 @@ I still can't write a for-loop from memory. Claude doesn't seem to mind.
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-en-dark.svg">
   <img src="assets/stack-en-light.svg" alt="The tech stack of someone who can't code" width="100%">
 </picture>
+
+<!-- text:stack -->
+<details>
+<summary>📱 Can't read it on a phone? Plain text</summary>
+
+| The sensible approach | What I actually did |
+|---|---|
+| ~~Open terminal~~ | Type claude. That's also my IDE, my shell, and my entire dev environment. |
+| ~~Write code~~ | Describe what I want in Chinese. Claude writes it. |
+| ~~Debug~~ | "It broke again" + paste the error |
+| ~~git rebase~~ | "Claude, what does this even mean?" |
+| ~~Code review~~ | Whoever I'm talking to owns the task. Code goes to Kimi and a few fresh Claude subagents, read blind. Plans and writing go to Kimi and AGY, each in a separate room, three rounds max. I read the disagreements and decide. |
+| ~~Need a second opinion~~ | Hands-on work goes to Kimi first, AGY when Kimi's runs dry. Pure judgement goes to AGY. Codex and ChatGPT on the web went off shift in December. |
+| ~~Need an image~~ | Gemini on the web. Codex used to draw, until its batches ate the VPN; then ChatGPT on the web, until its subscription ended in December. Gemini was laid off in April, rehired in October, benched, and is now the one left holding the pen. No hard feelings. |
+| ~~Need a prompt~~ | "去弹药库找个 XX" — index → sub-index → recipe. Three hops, no scrolling. |
+| ~~Read error logs~~ | "WHERE IS YOUR LOGIC??" |
+| ~~Rollback~~ | "You wrote this yourself and you don't recognize it??" |
+| ~~Deploy~~ | "It was JUST working! Did you lose your memory?!" (It did. Hence the memory layer.) |
+| ~~Kill a process~~ | "Good job, take a rest" (yes, I'm talking to Claude) |
+| ~~Rush to ship~~ | "Slow down — people on old versions haven't caught up yet" |
+| ~~Write commit msg~~ | "Thanks for staying up late with me" |
+| ~~Write docs~~ | hahahahahaha (no) |
+
+</details>
+<!-- /text:stack -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/headings/fun-en-dark.svg">
@@ -92,7 +151,7 @@ The old map stacked 11 floors like a tower, and every repo got filed wherever it
   <img src="assets/empire-en-light.svg" alt="The CC Empire in six layers: 1 Reach, 2 Crew, 3 Memory, 4 Arsenal, 5 Factory, with lessons flowing back into Memory and recipes into Arsenal; 0 Ground underneath" width="100%">
 </picture>
 
-<p align="center"><sub>6 layers · 1 feedback loop · 0 for-loops · tap a layer to open it</sub></p>
+<p align="center"><sub>6 layers · 1 feedback loop · 0 for-loops · open a layer below for details</sub></p>
 
 <details>
 <summary><b>1 · REACH — where do I talk to it?</b></summary>
@@ -233,6 +292,9 @@ Private on purpose. Nobody visits a building for its foundations, but nothing st
   <img src="assets/headings/arsenal-en-light.svg" alt="Spotlight: the prompt arsenal" width="100%">
 </picture>
 
+<details>
+<summary><b>Open the arsenal</b>: where recipes come from, how they get in, how I fetch them (flow, numbers, house rules)</summary>
+
 It started in April as "save this prompt, it's pretty." By October it had a front desk, a filing system, a bouncer, and a librarian who answers in three hops.
 
 <picture>
@@ -253,6 +315,8 @@ House rules:
 </picture>
 
 **Why it's private:** most recipes are adapted from other creators, some under non-commercial licences. Keeping their credit straight is my job; redistributing their work isn't my call. So the shelf stays private, and the method is right here.
+
+</details>
 
 
 <details>

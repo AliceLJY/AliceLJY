@@ -19,8 +19,8 @@
     ],
     [
       "reviewers",
-      "Kimi · AGY · Codex — cold reads, kept apart",
-      "Kimi · AGY · Codex——冷读，互相隔离"
+      "Kimi · AGY — cold reads, kept apart",
+      "Kimi · AGY——冷读，互相隔离"
     ],
     [
       "code review",
@@ -34,8 +34,18 @@
     ],
     [
       "images",
-      "ChatGPT on the web · Gemini as backup",
-      "网页版 ChatGPT · Gemini 兜底"
+      "Gemini on the web",
+      "网页版 Gemini"
+    ],
+    [
+      "patrol",
+      "Duet — playground patrols and test PRs, from the cloud",
+      "Duet——在云端巡检 playground、给各仓补测试，交回 PR"
+    ],
+    [
+      "screening",
+      "Muse — watches every cut before it ships",
+      "Muse——成片上线前先看一遍"
     ],
     [
       "night shift",
@@ -325,21 +335,21 @@
     ],
     [
       "Code review",
-      "Whoever I'm talking to owns the task. Code goes to Kimi and a few fresh Claude subagents, read blind. Plans and writing go to Kimi, AGY and Codex, each in a separate room, three rounds max. I read the disagreements and decide.",
+      "Whoever I'm talking to owns the task. Code goes to Kimi and a few fresh Claude subagents, read blind. Plans and writing go to Kimi and AGY, each in a separate room, three rounds max. I read the disagreements and decide.",
       "代码审查",
-      "当前跟我对话的那位当 owner。代码交给 Kimi 和几个新开的 Claude 子 agent 盲审；方案和文章交给 Kimi、AGY、Codex，各自关在小黑屋里冷读，最多三轮。我看它们的分歧，最后拍板。"
+      "当前跟我对话的那位当 owner。代码交给 Kimi 和几个新开的 Claude 子 agent 盲审；方案和文章交给 Kimi、AGY，各自关在小黑屋里冷读，最多三轮。我看它们的分歧，最后拍板。"
     ],
     [
       "Need a second opinion",
-      "Hands-on work goes to Kimi first, Codex when its quota allows, AGY when Kimi's runs dry. Pure judgement goes to AGY. ChatGPT on the web has retired from consulting — it only draws now.",
+      "Hands-on work goes to Kimi first, AGY when Kimi's runs dry. Pure judgement goes to AGY. Codex and ChatGPT on the web went off shift in December.",
       "需要第二意见",
-      "要动手的先交 Kimi，Codex 有额度时也接，Kimi 额度用完由 AGY 顶上；要纯判断的交给 AGY。网页版 ChatGPT 已经不当顾问了，现在只画画。"
+      "要动手的先交 Kimi，Kimi 额度用完由 AGY 顶上；要纯判断的交给 AGY。Codex 和网页版 ChatGPT 12 月起不在班。"
     ],
     [
       "Need an image",
-      "ChatGPT on the web by default, Gemini on the web as backup. Codex used to draw, until its batches ate the VPN. Gemini was laid off in April, rehired in October, benched, and is now back as the understudy. No hard feelings.",
+      "Gemini on the web. Codex used to draw, until its batches ate the VPN; then ChatGPT on the web, until its subscription ended in December. Gemini was laid off in April, rehired in October, benched, and is now the one left holding the pen. No hard feelings.",
       "需要图片",
-      "默认网页版 ChatGPT，网页版 Gemini 兜底。以前是 Codex 画，直到它的批量出图把 VPN 流量吃光。Gemini 四月被裁、十月返聘、坐过替补席，现在又回来当候补。大家都很体面。"
+      "网页版 Gemini。以前是 Codex 画，直到它的批量出图把 VPN 流量吃光；后来交给网页版 ChatGPT，直到 12 月订阅到期。Gemini 四月被裁、十月返聘、坐过替补席，现在成了唯一拿笔的那位。大家都很体面。"
     ],
     [
       "Need a prompt",
@@ -417,9 +427,9 @@
     ],
     [
       "DRAW",
-      "ChatGPT on the web by default, Gemini as backup",
+      "Gemini on the web",
       "出图",
-      "默认网页版 ChatGPT，Gemini 兜底"
+      "网页版 Gemini"
     ],
     [
       "SHIP",

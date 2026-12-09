@@ -536,8 +536,51 @@ def rules(data, lang, theme):
     return svg(w, y, "".join(parts), ".row{animation:up .6s ease-out both}" + FADE, label)
 
 
+# ---------------------------------------------------------------- phone text
+# On a phone GitHub shrinks these 880-wide cards to about 308 px, so their 12–15 px text lands at 4–5 px (measured
+# 2026-12-09 at 390 wide). Each text-heavy card gets a folded plain-text copy in the README, written from the same
+# profile.json between <!-- text:KEY --> and <!-- /text:KEY --> markers, so the picture and the text never drift.
+TEXT_LABEL = {"en": "📱 Can't read it on a phone? Plain text", "zh": "📱 手机上看不清？文字版"}
+
+
+def md(s):
+    return str(s).replace("|", "\\|").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def text_now(data, lang):
+    return "\n".join(f"- **{md(k)}** — {md(en if lang == 'en' else zh)}" for k, en, zh in data["now"])
+
+
+def text_timeline(data, lang):
+    return "\n".join(f"- **{md(m_en if lang == 'en' else m_zh)}** — {md(s_en if lang == 'en' else s_zh)}"
+                     for m_en, s_en, m_zh, s_zh in data["timeline"])
+
+
+def text_stack(data, lang):
+    head, *rows = data["stack"]
+    a, b = (0, 1) if lang == "en" else (2, 3)
+    out = [f"| {md(head[a])} | {md(head[b])} |", "|---|---|"]
+    out += [f"| ~~{md(r[a])}~~ | {md(r[b])} |" for r in rows]
+    return "\n".join(out)
+
+
+def fill_readme(data, lang):
+    path = ROOT / ("README.md" if lang == "en" else "README_CN.md")
+    s = path.read_text(encoding="utf-8")
+    for key, body in (("now", text_now), ("timeline", text_timeline), ("stack", text_stack)):
+        start, end = f"<!-- text:{key} -->", f"<!-- /text:{key} -->"
+        i, j = s.find(start), s.find(end)
+        if i < 0 or j < i:
+            continue  # a README without the markers is left alone
+        block = f"\n<details>\n<summary>{TEXT_LABEL[lang]}</summary>\n\n{body(data, lang)}\n\n</details>\n"
+        s = s[:i + len(start)] + block + s[j:]
+    path.write_text(s, encoding="utf-8")
+
+
 def main():
     data = json.loads((ROOT / "profile.json").read_text(encoding="utf-8"))
+    for lang in ("en", "zh"):
+        fill_readme(data, lang)
     for lang in ("en", "zh"):
         write(f"now-{lang}.svg", now(data, lang))
         for theme in THEMES:

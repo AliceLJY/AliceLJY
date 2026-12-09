@@ -123,7 +123,7 @@ I still can't write a for-loop from memory. Claude doesn't seem to mind.
   <img src="assets/headings/fun-en-light.svg" alt="Built for fun" width="100%">
 </picture>
 
-Nobody asked for these, which is the point. The [playground](https://aliceljy.github.io/playground/) has a whole shelf of them; here are six.
+Nobody asked for these, which is the point. The [playground](https://aliceljy.github.io/playground/) has a whole shelf of them; here are eight.
 
 <!-- showcase -->
 <table>

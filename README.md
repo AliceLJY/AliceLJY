@@ -10,7 +10,7 @@
   <a href="README_CN.md"><img src="https://img.shields.io/badge/中文版-read_in_Chinese-FF6B9D?style=for-the-badge" alt="中文版" /></a>
   <a href="https://aliceljy.github.io"><img src="https://img.shields.io/badge/home-aliceljy.github.io-3B82F6?style=for-the-badge" alt="homepage" /></a>
   <a href="https://aliceljy.github.io/playground/"><img src="https://img.shields.io/badge/play-playground-84CC16?style=for-the-badge" alt="playground" /></a>
-  <a href="#wechat"><img src="https://img.shields.io/badge/WeChat-我的AI小木屋-F97316?style=for-the-badge" alt="WeChat" /></a>
+  <a href="#videos"><img src="https://img.shields.io/badge/Videos-watch_the_shorts-FF0000?style=for-the-badge" alt="Videos" /></a>
 </p>
 
 <picture>
@@ -347,9 +347,17 @@ A full year before the rest. A non-coder's first "I made a thing." We don't talk
 
 ---
 
+<a id="videos"></a>
+<p align="center">
+  <b>Videos</b> — these days I mostly make short films with AI. They live here:<br/>
+  <a href="https://www.youtube.com/@aliceljy_hahaha">YouTube</a> ·
+  <a href="https://www.douyin.com/user/MS4wLjABAAAAfzWX8-FGPOx7_w2xdXnWIpAZgzHqoMOeUtorJJrOTMW-BC1Gk0wWdk3-o_VqcPZ2">Douyin</a> ·
+  <a href="https://v.kuaishou.com/KRDDP5wa">Kuaishou</a> ·
+  WeChat Channels「睿智的雌雄同体」
+</p>
+
 <a id="wechat"></a>
 <p align="center">
-  <img src="wechat-qrcode.jpg" alt="我的AI小木屋 WeChat QR Code" width="200" /><br/>
-  <b>我的AI小木屋</b> (WeChat) · A non-coder's real journey building with Claude<br/>
-  <a href="https://weibo.com/u/1240841220">Weibo: 安闲静雅</a>
+  <img src="wechat-qrcode.jpg" alt="我的AI小木屋 WeChat QR Code" width="110" /><br/>
+  <sub><b>我的AI小木屋</b> (WeChat) · A non-coder's real journey building with Claude · <a href="https://weibo.com/u/1240841220">Weibo: 安闲静雅</a></sub>
 </p>

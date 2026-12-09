@@ -10,7 +10,7 @@
   <a href="README.md"><img src="https://img.shields.io/badge/English-read_in_English-FF6B9D?style=for-the-badge" alt="English" /></a>
   <a href="https://aliceljy.github.io"><img src="https://img.shields.io/badge/主页-aliceljy.github.io-3B82F6?style=for-the-badge" alt="个人主页" /></a>
   <a href="https://aliceljy.github.io/playground/"><img src="https://img.shields.io/badge/玩一下-playground-84CC16?style=for-the-badge" alt="playground" /></a>
-  <a href="#wechat"><img src="https://img.shields.io/badge/公众号-我的AI小木屋-F97316?style=for-the-badge" alt="公众号" /></a>
+  <a href="#videos"><img src="https://img.shields.io/badge/视频-看短片-FF0000?style=for-the-badge" alt="视频" /></a>
 </p>
 
 <picture>
@@ -347,9 +347,17 @@
 
 ---
 
+<a id="videos"></a>
+<p align="center">
+  <b>视频</b>：现在主要在做和 AI 一起拍的短片，都在这几处<br/>
+  <a href="https://www.youtube.com/@aliceljy_hahaha">YouTube</a> ·
+  <a href="https://www.douyin.com/user/MS4wLjABAAAAfzWX8-FGPOx7_w2xdXnWIpAZgzHqoMOeUtorJJrOTMW-BC1Gk0wWdk3-o_VqcPZ2">抖音</a> ·
+  <a href="https://v.kuaishou.com/KRDDP5wa">快手</a> ·
+  视频号「睿智的雌雄同体」
+</p>
+
 <a id="wechat"></a>
 <p align="center">
-  <img src="wechat-qrcode.jpg" alt="我的AI小木屋 微信公众号二维码" width="200" /><br/>
-  <b>我的AI小木屋</b>（微信公众号）· 一个不会写代码的人跟 Claude 过日子的真实记录<br/>
-  <a href="https://weibo.com/u/1240841220">微博: 安闲静雅</a>
+  <img src="wechat-qrcode.jpg" alt="我的AI小木屋 微信公众号二维码" width="110" /><br/>
+  <sub><b>我的AI小木屋</b>（微信公众号）· 一个不会写代码的人跟 Claude 过日子的真实记录 · <a href="https://weibo.com/u/1240841220">微博: 安闲静雅</a></sub>
 </p>

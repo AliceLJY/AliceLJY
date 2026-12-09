@@ -57,7 +57,8 @@ def stats(data, lang, theme):
     if lang == "en":
         tiles = [
             (s["public_active"], "public repos, active", f"+ {s['public_retired']} retired with honours", PURPLE),
-            (s["merged_prs"], "merged pull requests", f"{s['merged_prs_elsewhere']} landed in others' repos", BLUE),
+            # Only PRs merged into other people's repos count (Alice 12-09: own repos "don't mean much").
+            (s["merged_prs_elsewhere"], "PRs merged elsewhere", "my own repos don't count", BLUE),
             (pg, "playground pieces", f"{s['playground_games']} games · {s['playground_exhibits']} 3D exhibits", LIME),
             (s["for_loops"], "for-loops written", "by me. Claude wrote the rest.", ORANGE),
         ]
@@ -65,7 +66,7 @@ def stats(data, lang, theme):
     else:
         tiles = [
             (s["public_active"], "在役公开仓库", f"另有 {s['public_retired']} 个光荣退役", PURPLE),
-            (s["merged_prs"], "已合并 PR", f"其中 {s['merged_prs_elsewhere']} 个合进别人的项目", BLUE),
+            (s["merged_prs_elsewhere"], "合进别人项目的 PR", "自己仓库里的不算", BLUE),
             (pg, "playground 作品", f"{s['playground_games']} 个小游戏 · {s['playground_exhibits']} 个 3D 展页", LIME),
             (s["for_loops"], "手写 for 循环", "剩下的都是 Claude 写的", ORANGE),
         ]

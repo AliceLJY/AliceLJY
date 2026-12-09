@@ -15,7 +15,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-zh-dark.svg">
-  <img src="assets/stats-zh-light.svg" alt="实时数字：公开仓库、已合并 PR、playground 作品、手写 for 循环" width="100%">
+  <img src="assets/stats-zh-light.svg" alt="实时数字：公开仓库、合进别人项目的 PR、playground 作品、手写 for 循环" width="100%">
 </picture>
 
 ---

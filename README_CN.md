@@ -127,16 +127,20 @@
 
 <table>
 <tr>
+<td width="50%"><a href="https://aliceljy.github.io/playground/lumao/"><img src="assets/showcase/lumao-zh.svg" alt="撸猫撸了一手毛" width="100%"></a></td>
+<td width="50%"><a href="https://aliceljy.github.io/playground/sanhua-bath/"><img src="assets/showcase/sanhua-bath-zh.svg" alt="猫猫不想洗澡" width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://aliceljy.github.io/playground/xiaoju-4am/"><img src="assets/showcase/xiaoju-4am-zh.svg" alt="小橘四点要饭" width="100%"></a></td>
+<td width="50%"><a href="https://aliceljy.github.io/playground/xiaoju-racing/"><img src="assets/showcase/xiaoju-racing-zh.svg" alt="小橘飞车" width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://aliceljy.github.io/playground/gummy-bears/"><img src="assets/showcase/gummy-bears-zh.svg" alt="软糖熊" width="100%"></a></td>
 <td width="50%"><a href="https://aliceljy.github.io/playground/qilou-rain/"><img src="assets/showcase/qilou-rain-zh.svg" alt="骑楼雨夜" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/suisui/"><img src="assets/showcase/suisui-zh.svg" alt="碎碎平安" width="100%"></a></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://aliceljy.github.io/playground/thirteen-hongs/"><img src="assets/showcase/thirteen-hongs-zh.svg" alt="十三行江岸" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/sacred-heart-cathedral/"><img src="assets/showcase/sacred-heart-cathedral-zh.svg" alt="石室圣心大教堂" width="100%"></a></td>
-</tr>
-<tr>
 <td width="50%"><a href="https://aliceljy.github.io/playground/sky-citadel/"><img src="assets/showcase/sky-citadel-zh.svg" alt="浮空之城" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/snowline-cabin/"><img src="assets/showcase/snowline-cabin-zh.svg" alt="雪线之上的小木屋" width="100%"></a></td>
 </tr>
 </table>
 

@@ -60,6 +60,56 @@
   ],
   "showcase": [
     {
+      "slug": "lumao",
+      "kind": [
+        "GAME",
+        "小游戏"
+      ],
+      "en": "Fur All Over My Hand",
+      "zh": "撸猫撸了一手毛",
+      "url": "https://aliceljy.github.io/playground/lumao/"
+    },
+    {
+      "slug": "sanhua-bath",
+      "kind": [
+        "GAME",
+        "小游戏"
+      ],
+      "en": "Cats Don't Want a Bath",
+      "zh": "猫猫不想洗澡",
+      "url": "https://aliceljy.github.io/playground/sanhua-bath/"
+    },
+    {
+      "slug": "xiaoju-4am",
+      "kind": [
+        "GAME",
+        "小游戏"
+      ],
+      "en": "Xiaoju at 4 AM",
+      "zh": "小橘四点要饭",
+      "url": "https://aliceljy.github.io/playground/xiaoju-4am/"
+    },
+    {
+      "slug": "xiaoju-racing",
+      "kind": [
+        "GAME",
+        "小游戏"
+      ],
+      "en": "Xiaoju Racing",
+      "zh": "小橘飞车",
+      "url": "https://aliceljy.github.io/playground/xiaoju-racing/"
+    },
+    {
+      "slug": "gummy-bears",
+      "kind": [
+        "3D EXHIBIT",
+        "3D 展页"
+      ],
+      "en": "Gummy Bears",
+      "zh": "软糖熊",
+      "url": "https://aliceljy.github.io/playground/gummy-bears/"
+    },
+    {
       "slug": "qilou-rain",
       "kind": [
         "GAME",
@@ -68,16 +118,6 @@
       "en": "Qilou Rain",
       "zh": "骑楼雨夜",
       "url": "https://aliceljy.github.io/playground/qilou-rain/"
-    },
-    {
-      "slug": "suisui",
-      "kind": [
-        "GAME",
-        "小游戏"
-      ],
-      "en": "Shatter Your Worries",
-      "zh": "碎碎平安",
-      "url": "https://aliceljy.github.io/playground/suisui/"
     },
     {
       "slug": "thirteen-hongs",
@@ -90,16 +130,6 @@
       "url": "https://aliceljy.github.io/playground/thirteen-hongs/"
     },
     {
-      "slug": "sacred-heart-cathedral",
-      "kind": [
-        "3D EXHIBIT",
-        "3D 展页"
-      ],
-      "en": "Sacred Heart Cathedral",
-      "zh": "石室圣心大教堂",
-      "url": "https://aliceljy.github.io/playground/sacred-heart-cathedral/"
-    },
-    {
       "slug": "sky-citadel",
       "kind": [
         "3D EXHIBIT",
@@ -108,16 +138,6 @@
       "en": "Sky Citadel",
       "zh": "浮空之城",
       "url": "https://aliceljy.github.io/playground/sky-citadel/"
-    },
-    {
-      "slug": "snowline-cabin",
-      "kind": [
-        "3D EXHIBIT",
-        "3D 展页"
-      ],
-      "en": "Cabin Above the Snowline",
-      "zh": "雪线之上的小木屋",
-      "url": "https://aliceljy.github.io/playground/snowline-cabin/"
     }
   ],
   "empire": {

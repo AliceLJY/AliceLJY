@@ -127,16 +127,20 @@ Nobody asked for these, which is the point. The [playground](https://aliceljy.gi
 
 <table>
 <tr>
+<td width="50%"><a href="https://aliceljy.github.io/playground/lumao/"><img src="assets/showcase/lumao-en.svg" alt="Fur All Over My Hand" width="100%"></a></td>
+<td width="50%"><a href="https://aliceljy.github.io/playground/sanhua-bath/"><img src="assets/showcase/sanhua-bath-en.svg" alt="Cats Don't Want a Bath" width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://aliceljy.github.io/playground/xiaoju-4am/"><img src="assets/showcase/xiaoju-4am-en.svg" alt="Xiaoju at 4 AM" width="100%"></a></td>
+<td width="50%"><a href="https://aliceljy.github.io/playground/xiaoju-racing/"><img src="assets/showcase/xiaoju-racing-en.svg" alt="Xiaoju Racing" width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://aliceljy.github.io/playground/gummy-bears/"><img src="assets/showcase/gummy-bears-en.svg" alt="Gummy Bears" width="100%"></a></td>
 <td width="50%"><a href="https://aliceljy.github.io/playground/qilou-rain/"><img src="assets/showcase/qilou-rain-en.svg" alt="Qilou Rain" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/suisui/"><img src="assets/showcase/suisui-en.svg" alt="Shatter Your Worries" width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://aliceljy.github.io/playground/thirteen-hongs/"><img src="assets/showcase/thirteen-hongs-en.svg" alt="Thirteen Hongs" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/sacred-heart-cathedral/"><img src="assets/showcase/sacred-heart-cathedral-en.svg" alt="Sacred Heart Cathedral" width="100%"></a></td>
-</tr>
-<tr>
+<td width="50%"><a href="https://aliceljy.github.io/playground/thirteen-hongs/"><img src="assets/showcase/thirteen-hongs-en.svg" alt="Thirteen Hongs, c. 1805" width="100%"></a></td>
 <td width="50%"><a href="https://aliceljy.github.io/playground/sky-citadel/"><img src="assets/showcase/sky-citadel-en.svg" alt="Sky Citadel" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/snowline-cabin/"><img src="assets/showcase/snowline-cabin-en.svg" alt="Cabin Above the Snowline" width="100%"></a></td>
 </tr>
 </table>
 

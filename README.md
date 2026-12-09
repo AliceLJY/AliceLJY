@@ -18,6 +18,11 @@
   <img src="assets/stats-en-light.svg" alt="Live numbers: public repos, PRs merged into others' repos, playground pieces, for-loops written" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-en-dark.svg">
+  <img src="assets/cat-en-light.svg" alt="A day of the gym cat: a set at 19:00, asleep at 02:00, coffee at 07:30, typing at 10:00, a stretch at 13:00" width="100%">
+</picture>
+
 ---
 
 <picture>

@@ -18,6 +18,11 @@
   <img src="assets/stats-zh-light.svg" alt="实时数字：公开仓库、合进别人项目的 PR、playground 作品、手写 for 循环" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-zh-dark.svg">
+  <img src="assets/cat-zh-light.svg" alt="撸铁猫的一天：19:00 再来一组，02:00 睡着了，07:30 喝咖啡，10:00 敲代码，13:00 伸懒腰" width="100%">
+</picture>
+
 ---
 
 <picture>

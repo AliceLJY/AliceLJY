@@ -8,6 +8,7 @@ Writes into assets/:
   now-{en,zh}.svg                   animated terminal: who is on shift
   empire-{en,zh}-{light,dark}.svg   the six-layer map with a flowing feedback loop
   showcase/<slug>-{en,zh}.svg       playground cards, built from showcase/<slug>.jpg
+  cat-{en,zh}-{light,dark}.svg      the gym cat's day, built from cat/day-<pose>.webp
 
 Standard library only. Every card is complete at rest: the loops only add motion on top of the
 finished picture (a row nods, a bar recharges, a dot pings down the rail), and every keyframe set
@@ -287,6 +288,78 @@ def showcase_card(item, lang):
     style = (".zoom{transform-origin:center;transform-box:fill-box;animation:kb 14s ease-in-out infinite alternate}"
              "@keyframes kb{to{transform:scale(1.07)}}")
     return svg(w, h, body, style, f"{title} ({kind})")
+
+
+# ---------------------------------------------------------------- the gym cat
+CAT_TONE = {"lift": ORANGE, "sleep": PURPLE, "coffee": YELLOW, "type": BLUE, "stretch": LIME}
+
+
+def cat(data, lang, theme):
+    """The gym cat's day: five poses in a loop, a hop at every change, a speech bubble that follows.
+
+    The frames (assets/cat/day-<pose>.webp) were drawn by Gemini from the banner cat, cut out with macOS
+    Vision and placed in one shared frame box, so swapping them never makes the cat jump around. At rest
+    (reduced motion, or before the loop starts) only the first pose shows, with its line.
+    """
+    c, zh = THEMES[theme], lang == "zh"
+    day = data["cat"]["day"]
+    n, slot = len(day), 2.8
+    period = n * slot
+    fade = 0.25 / period * 100
+    w, h = 880, 230
+    kx, ky, ks = 132, 12, 206            # the cat's box
+    floor = ky + ks - 8
+    bx, by, bw, bh = 398, 50, 446, 110   # the speech bubble
+    frames, lines = [], []
+    for i, (pose, clock, en, zhl) in enumerate(day):
+        img = base64.b64encode((ASSETS / "cat" / f"day-{pose}.webp").read_bytes()).decode()
+        d = f"animation-delay:{i * slot - period:.2f}s"
+        op = "" if i == 0 else ' opacity="0"'
+        zz = ""
+        if pose == "sleep":
+            zz = "".join(f'<text class="z" x="{kx + 150 + k * 16}" y="{ky + 70 - k * 14}" font-family="{SANS}" '
+                         f'font-size="{16 + k * 5}" font-weight="800" fill="{PURPLE}" style="animation-delay:{k * 0.8:.1f}s">z</text>'
+                         for k in range(3))
+        frames.append(f'<g class="f" style="{d}"{op}><image x="{kx}" y="{ky}" width="{ks}" height="{ks}" '
+                      f'href="data:image/webp;base64,{img}"/>{zz}</g>')
+        tone = CAT_TONE.get(pose, PINK)
+        text = wrap(zhl if zh else en, 21, bw - 52, True)[:2]
+        ty = by + 74 if len(text) == 1 else by + 64
+        lines.append(f'<g class="f" style="{d}"{op}>'
+                     f'<rect x="{bx + 24}" y="{by + 16}" width="74" height="26" rx="13" fill="{tone}"/>'
+                     f'<text x="{bx + 61}" y="{by + 34}" text-anchor="middle" font-family="{MONO}" font-size="14" '
+                     f'font-weight="800" fill="#FFFFFF">{t(clock)}</text>'
+                     f'<text font-family="{SANS}" font-size="21" font-weight="800" fill="{c["ink"]}">'
+                     f'{tspans(text, bx + 26, ty, 27)}</text></g>')
+    rnd = lcg(zlib.crc32(b"cat-floor"))
+    floor_line = rough_underline(kx - 30, kx + ks + 30, floor, rnd)[0]
+    tail = f"M{bx + 2} {by + 40} L{bx - 26} {by + 58} L{bx + 2} {by + 70}"
+    caption = data["cat"]["caption"][1 if zh else 0]
+    body = (f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="22" fill="{c["card"]}" stroke="{c["line"]}"/>'
+            f'<path d="{floor_line}" fill="none" stroke="{c["line"]}" stroke-width="4" stroke-linecap="round"/>'
+            f'<ellipse class="sh" cx="{kx + ks / 2}" cy="{floor + 2}" rx="62" ry="7" fill="{c["line"]}"/>'
+            f'<g class="cat">{"".join(frames)}</g>'
+            f'<rect x="{bx + 5}" y="{by + 5}" width="{bw}" height="{bh}" rx="20" fill="{PINK}"/>'
+            f'<path d="{tail}" fill="{c["card"]}" stroke="{c["ink"]}" stroke-width="2.5" stroke-linejoin="round"/>'
+            f'<rect x="{bx}" y="{by}" width="{bw}" height="{bh}" rx="20" fill="{c["card"]}" stroke="{c["ink"]}" stroke-width="2.5"/>'
+            f'<path d="M{bx + 1.5} {by + 44} L{bx + 1.5} {by + 66}" stroke="{c["card"]}" stroke-width="3"/>'
+            + "".join(lines) +
+            f'<text x="{w - 26}" y="{h - 18}" text-anchor="end" font-family="{SANS}" font-size="12" '
+            f'fill="{c["muted"]}">{t(caption)}</text>')
+    style = (f".f{{animation:show {period:.1f}s linear infinite}}"
+             f"@keyframes show{{0%,{100 / n - fade:.2f}%{{opacity:1}}{100 / n:.2f}%,{100 - fade:.2f}%{{opacity:0}}100%{{opacity:1}}}}"
+             # one hop per pose; the swap lands while the cat is in the air
+             f".cat{{transform-box:fill-box;transform-origin:50% 100%;animation:hop {slot}s ease-in-out -0.35s infinite}}"
+             "@keyframes hop{0%,28%,100%{transform:none}5%{transform:translateY(2px) scale(1.06,.94)}"
+             "13%{transform:translateY(-16px) scale(.97,1.04)}21%{transform:translateY(1px) scale(1.04,.96)}"
+             "62%{transform:scale(1,1.015)}}"
+             f".sh{{transform-box:fill-box;transform-origin:center;animation:sh {slot}s ease-in-out -0.35s infinite}}"
+             "@keyframes sh{0%,28%,100%{transform:none;opacity:1}13%{transform:scaleX(.7);opacity:.45}}"
+             ".z{animation:zz 2.4s ease-out infinite}"
+             "@keyframes zz{0%{opacity:0;transform:translate(0,0)}30%{opacity:1}100%{opacity:0;transform:translate(12px,-22px)}}")
+    alt = data["cat"]["alt"][1 if zh else 0]
+    label = alt + ": " + "; ".join(f"{clock} {zhl if zh else en}" for _, clock, en, zhl in day)
+    return svg(w, h, body, style, label)
 
 
 # ---------------------------------------------------------------- text layout helpers
@@ -683,6 +756,8 @@ def main():
                 write(f"headings/{key}-{lang}-{theme}.svg", heading(data, key, lang, theme))
         for item in data["showcase"]:
             write(f"showcase/{item['slug']}-{lang}.svg", showcase_card(item, lang))
+        for theme in THEMES:
+            write(f"cat-{lang}-{theme}.svg", cat(data, lang, theme))
     print("rendered into", ASSETS)
 
 

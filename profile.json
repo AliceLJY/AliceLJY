@@ -633,5 +633,48 @@
       "for 循环",
       0
     ]
-  ]
+  ],
+  "cat": {
+    "_note": "The gym cat's day (2026-12-10). Frames live in assets/cat/day-<pose>.webp; render_profile.py embeds them. Times are Guangzhou time; the card loops through them, it does not follow the real clock (that would need a commit every hour).",
+    "alt": [
+      "A day of the gym cat",
+      "撸铁猫的一天"
+    ],
+    "day": [
+      [
+        "lift",
+        "19:00",
+        "One more set.",
+        "再来一组。"
+      ],
+      [
+        "sleep",
+        "02:00",
+        "Night shift belongs to the Telegram bridges.",
+        "夜班归 Telegram 桥。"
+      ],
+      [
+        "coffee",
+        "07:30",
+        "Coffee first. Commits later.",
+        "先喝咖啡，再提交。"
+      ],
+      [
+        "type",
+        "10:00",
+        "Typing in Chinese. Claude writes the for-loops.",
+        "我打中文，for 循环归 Claude。"
+      ],
+      [
+        "stretch",
+        "13:00",
+        "Stretch break. The bots keep going.",
+        "伸个懒腰，AI 们接着干。"
+      ]
+    ],
+    "caption": [
+      "a day in the cabin · Guangzhou time",
+      "小木屋的一天 · 广州时间"
+    ]
+  }
 }

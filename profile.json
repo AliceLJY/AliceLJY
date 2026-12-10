@@ -635,46 +635,68 @@
     ]
   ],
   "cat": {
-    "_note": "The gym cat's day (2026-12-10). Frames live in assets/cat/day-<pose>.webp; render_profile.py embeds them. Times are Guangzhou time; the card loops through them, it does not follow the real clock (that would need a commit every hour).",
+    "_note": "The gym cat (2026-12-10). Frames live in assets/cat/day-<pose>.webp; render_profile.py embeds them. Light mode is the cat's day, dark mode its night, so the card follows the visitor's own system appearance (many switch to dark at sunset) without a commit every hour. The first pose of each list is what reduced motion shows.",
     "alt": [
-      "A day of the gym cat",
-      "撸铁猫的一天"
+      "The gym cat: by day it lifts, has coffee, types and stretches; in dark mode it is night and the cat goes to sleep",
+      "撸铁猫：浅色模式是白天，举铁、喝咖啡、敲代码、伸懒腰；深色模式是夜里，写一会儿、拉伸一下就睡了"
     ],
-    "day": [
-      [
-        "lift",
-        "19:00",
-        "One more set.",
-        "再来一组。"
+    "light": {
+      "caption": [
+        "the cabin by day · switch to dark mode for the night",
+        "小木屋的白天 · 切到深色模式看夜里"
       ],
-      [
-        "sleep",
-        "02:00",
-        "Night shift belongs to the Telegram bridges.",
-        "夜班归 Telegram 桥。"
-      ],
-      [
-        "coffee",
-        "07:30",
-        "Coffee first. Commits later.",
-        "先喝咖啡，再提交。"
-      ],
-      [
-        "type",
-        "10:00",
-        "Typing in Chinese. Claude writes the for-loops.",
-        "我打中文，for 循环归 Claude。"
-      ],
-      [
-        "stretch",
-        "13:00",
-        "Stretch break. The bots keep going.",
-        "伸个懒腰，AI 们接着干。"
+      "poses": [
+        [
+          "lift",
+          "19:00",
+          "One more set.",
+          "再来一组。"
+        ],
+        [
+          "coffee",
+          "07:30",
+          "Coffee first. Commits later.",
+          "先喝咖啡，再提交。"
+        ],
+        [
+          "type",
+          "10:00",
+          "Typing in Chinese. Claude writes the for-loops.",
+          "我打中文，for 循环归 Claude。"
+        ],
+        [
+          "stretch",
+          "13:00",
+          "Stretch break. The bots keep going.",
+          "伸个懒腰，AI 们接着干。"
+        ]
       ]
-    ],
-    "caption": [
-      "a day in the cabin · Guangzhou time",
-      "小木屋的一天 · 广州时间"
-    ]
+    },
+    "dark": {
+      "caption": [
+        "the cabin by night · switch to light mode for the day",
+        "小木屋的夜里 · 切到浅色模式看白天"
+      ],
+      "poses": [
+        [
+          "sleep",
+          "02:00",
+          "Night shift belongs to the Telegram bridges.",
+          "夜班归 Telegram 桥。"
+        ],
+        [
+          "type",
+          "22:00",
+          "Late at night is the quietest time to write.",
+          "夜里写东西最安静。"
+        ],
+        [
+          "stretch",
+          "23:30",
+          "A stretch before bed.",
+          "睡前拉伸一下。"
+        ]
+      ]
+    }
   }
 }

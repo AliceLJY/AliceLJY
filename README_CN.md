@@ -20,7 +20,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cat-zh-dark.svg">
-  <img src="assets/cat-zh-light.svg" alt="撸铁猫的一天：19:00 再来一组，02:00 睡着了，07:30 喝咖啡，10:00 敲代码，13:00 伸懒腰" width="100%">
+  <img src="assets/cat-zh-light.svg" alt="撸铁猫：浅色模式是白天，举铁、喝咖啡、敲代码、伸懒腰；深色模式是夜里，写一会儿、拉伸一下就睡了" width="100%">
 </picture>
 
 ---

@@ -20,7 +20,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cat-en-dark.svg">
-  <img src="assets/cat-en-light.svg" alt="A day of the gym cat: a set at 19:00, asleep at 02:00, coffee at 07:30, typing at 10:00, a stretch at 13:00" width="100%">
+  <img src="assets/cat-en-light.svg" alt="The gym cat: by day it lifts, has coffee, types and stretches; in dark mode it is night and the cat goes to sleep" width="100%">
 </picture>
 
 ---

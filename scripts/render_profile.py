@@ -295,15 +295,19 @@ CAT_TONE = {"lift": ORANGE, "sleep": PURPLE, "coffee": YELLOW, "type": BLUE, "st
 
 
 def cat(data, lang, theme):
-    """The gym cat's day: five poses in a loop, a hop at every change, a speech bubble that follows.
+    """The gym cat: poses in a loop, a hop at every change, a speech bubble that follows.
+
+    Light mode is the cat's day (lifting, coffee, typing, a stretch), dark mode its night (writing late, a
+    stretch, asleep), so the card follows the visitor's own system appearance, which many people let switch
+    at sunset. A README image can't read the clock, and redrawing it hourly would mean a commit an hour.
 
     The frames (assets/cat/day-<pose>.webp) were drawn by Gemini from the banner cat, cut out with macOS
     Vision and placed in one shared frame box, so swapping them never makes the cat jump around. At rest
     (reduced motion, or before the loop starts) only the first pose shows, with its line.
     """
     c, zh = THEMES[theme], lang == "zh"
-    day = data["cat"]["day"]
-    n, slot = len(day), 2.8
+    day = data["cat"][theme]["poses"]
+    n, slot = len(day), (2.8 if theme == "light" else 3.4)   # the night runs a little slower
     period = n * slot
     fade = 0.25 / period * 100
     w, h = 880, 230
@@ -334,7 +338,7 @@ def cat(data, lang, theme):
     rnd = lcg(zlib.crc32(b"cat-floor"))
     floor_line = rough_underline(kx - 30, kx + ks + 30, floor, rnd)[0]
     tail = f"M{bx + 2} {by + 40} L{bx - 26} {by + 58} L{bx + 2} {by + 70}"
-    caption = data["cat"]["caption"][1 if zh else 0]
+    caption = data["cat"][theme]["caption"][1 if zh else 0]
     body = (f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="22" fill="{c["card"]}" stroke="{c["line"]}"/>'
             f'<path d="{floor_line}" fill="none" stroke="{c["line"]}" stroke-width="4" stroke-linecap="round"/>'
             f'<ellipse class="sh" cx="{kx + ks / 2}" cy="{floor + 2}" rx="62" ry="7" fill="{c["line"]}"/>'
@@ -357,8 +361,7 @@ def cat(data, lang, theme):
              "@keyframes sh{0%,28%,100%{transform:none;opacity:1}13%{transform:scaleX(.7);opacity:.45}}"
              ".z{animation:zz 2.4s ease-out infinite}"
              "@keyframes zz{0%{opacity:0;transform:translate(0,0)}30%{opacity:1}100%{opacity:0;transform:translate(12px,-22px)}}")
-    alt = data["cat"]["alt"][1 if zh else 0]
-    label = alt + ": " + "; ".join(f"{clock} {zhl if zh else en}" for _, clock, en, zhl in day)
+    label = caption + ": " + "; ".join(f"{clock} {zhl if zh else en}" for _, clock, en, zhl in day)
     return svg(w, h, body, style, label)
 
 

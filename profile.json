@@ -60,6 +60,26 @@
   ],
   "showcase": [
     {
+      "slug": "fish-heist",
+      "kind": [
+        "GAME",
+        "小游戏"
+      ],
+      "en": "Dried Fish Heist",
+      "zh": "偷鱼干",
+      "url": "https://aliceljy.github.io/playground/fish-heist/"
+    },
+    {
+      "slug": "bun-poke",
+      "kind": [
+        "GAME",
+        "小游戏"
+      ],
+      "en": "Poke the Custard Bun",
+      "zh": "戳流沙包",
+      "url": "https://aliceljy.github.io/playground/bun-poke/"
+    },
+    {
       "slug": "lumao",
       "kind": [
         "GAME",

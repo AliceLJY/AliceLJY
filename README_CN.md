@@ -133,6 +133,10 @@
 <!-- showcase -->
 <table>
 <tr>
+<td width="50%"><a href="https://aliceljy.github.io/playground/fish-heist/"><img src="assets/showcase/fish-heist-zh.svg" alt="偷鱼干" width="100%"></a></td>
+<td width="50%"><a href="https://aliceljy.github.io/playground/bun-poke/"><img src="assets/showcase/bun-poke-zh.svg" alt="戳流沙包" width="100%"></a></td>
+</tr>
+<tr>
 <td width="50%"><a href="https://aliceljy.github.io/playground/lumao/"><img src="assets/showcase/lumao-zh.svg" alt="撸猫撸了一手毛" width="100%"></a></td>
 <td width="50%"><a href="https://aliceljy.github.io/playground/sanhua-bath/"><img src="assets/showcase/sanhua-bath-zh.svg" alt="猫猫不想洗澡" width="100%"></a></td>
 </tr>

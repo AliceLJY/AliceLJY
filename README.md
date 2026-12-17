@@ -133,6 +133,10 @@ Nobody asked for these, which is the point. The [playground](https://aliceljy.gi
 <!-- showcase -->
 <table>
 <tr>
+<td width="50%"><a href="https://aliceljy.github.io/playground/fish-heist/"><img src="assets/showcase/fish-heist-en.svg" alt="Dried Fish Heist" width="100%"></a></td>
+<td width="50%"><a href="https://aliceljy.github.io/playground/bun-poke/"><img src="assets/showcase/bun-poke-en.svg" alt="Poke the Custard Bun" width="100%"></a></td>
+</tr>
+<tr>
 <td width="50%"><a href="https://aliceljy.github.io/playground/lumao/"><img src="assets/showcase/lumao-en.svg" alt="Fur All Over My Hand" width="100%"></a></td>
 <td width="50%"><a href="https://aliceljy.github.io/playground/sanhua-bath/"><img src="assets/showcase/sanhua-bath-en.svg" alt="Cats Don't Want a Bath" width="100%"></a></td>
 </tr>

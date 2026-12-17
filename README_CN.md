@@ -57,7 +57,7 @@
   <img src="assets/headings/now-zh-light.svg" alt="现在谁在当班" width="100%">
 </picture>
 
-<img src="assets/now-zh.svg" alt="现在谁在当班：owner——当前跟我对话的那位，通常是 Claude Code；reviewers——Kimi、AGY；代码审查——Kimi 加新开的 Claude 子 agent；纯判断——AGY；出图——网页版 Gemini；巡检——Duet 在云端巡检 playground、给各仓补测试；审片——Muse；夜班——Telegram 桥和 E-twin；Discord bot——0" width="100%">
+<img src="assets/now-zh.svg" alt="现在谁在当班：owner——当前跟我对话的那位，通常是 Claude Code；reviewers——Kimi、AGY；代码审查——Kimi 加新开的 Claude 子 agent；纯判断——AGY；出图——网页版 Gemini；巡检——Duet 在云端巡检 playground、给各仓补测试；审片——Muse；夜班——Telegram 桥和 Duet；Discord bot——0" width="100%">
 
 <!-- text:now -->
 <details>
@@ -70,7 +70,7 @@
 - **images** — 网页版 Gemini
 - **patrol** — Duet——在云端巡检 playground、给各仓补测试，交回 PR
 - **screening** — Muse——成片上线前先看一遍
-- **night shift** — Telegram 桥（Kimi ×2、AGY ×1）· E-twin
+- **night shift** — Telegram 桥（Kimi ×2、AGY ×1）· Duet
 - **discord bots** — 0（巅峰是 5 个。四月的事就别提了。）
 
 </details>

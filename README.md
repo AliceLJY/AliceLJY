@@ -57,7 +57,7 @@
   <img src="assets/headings/now-en-light.svg" alt="Who's on shift right now" width="100%">
 </picture>
 
-<img src="assets/now-en.svg" alt="Who is on shift: owner — whoever I'm talking to, usually Claude Code; reviewers — Kimi, AGY; code review — Kimi plus fresh Claude subagents; judgement — AGY; images — Gemini on the web; patrol — Duet, playground patrols and test PRs from the cloud; screening — Muse; night shift — Telegram bridges and E-twin; Discord bots — 0" width="100%">
+<img src="assets/now-en.svg" alt="Who is on shift: owner — whoever I'm talking to, usually Claude Code; reviewers — Kimi, AGY; code review — Kimi plus fresh Claude subagents; judgement — AGY; images — Gemini on the web; patrol — Duet, playground patrols and test PRs from the cloud; screening — Muse; night shift — Telegram bridges and Duet; Discord bots — 0" width="100%">
 
 <!-- text:now -->
 <details>
@@ -70,7 +70,7 @@
 - **images** — Gemini on the web
 - **patrol** — Duet — playground patrols and test PRs, from the cloud
 - **screening** — Muse — watches every cut before it ships
-- **night shift** — Telegram bridges (Kimi ×2, AGY ×1) · E-twin
+- **night shift** — Telegram bridges (Kimi ×2, AGY ×1) · Duet
 - **discord bots** — 0  (peak was 5. we don't talk about April.)
 
 </details>

@@ -128,7 +128,7 @@
   <img src="assets/headings/fun-zh-light.svg" alt="做着玩的" width="100%">
 </picture>
 
-没人要求做这些，这正是重点。[playground](https://aliceljy.github.io/playground/) 里还有一整架，这里先放八个。
+没人要求做这些，这正是重点。[playground](https://aliceljy.github.io/playground/) 里还有一整架，这里先放十个，猫排前面。
 
 <!-- showcase -->
 <table>

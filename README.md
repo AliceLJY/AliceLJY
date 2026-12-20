@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="README_CN.md"><img src="https://img.shields.io/badge/中文版-read_in_Chinese-FF6B9D?style=for-the-badge" alt="中文版" /></a>
-  <a href="https://aliceljy.github.io"><img src="https://img.shields.io/badge/home-aliceljy.github.io-3B82F6?style=for-the-badge" alt="homepage" /></a>
-  <a href="https://aliceljy.github.io/playground/"><img src="https://img.shields.io/badge/play-playground-84CC16?style=for-the-badge" alt="playground" /></a>
+  <a href="https://aliceljy.xyz"><img src="https://img.shields.io/badge/home-aliceljy.xyz-3B82F6?style=for-the-badge" alt="homepage" /></a>
+  <a href="https://play.aliceljy.xyz/"><img src="https://img.shields.io/badge/play-playground-84CC16?style=for-the-badge" alt="playground" /></a>
   <a href="https://www.youtube.com/@aliceljy_hahaha"><img src="https://img.shields.io/badge/Videos-watch_the_shorts-FF0000?style=for-the-badge" alt="Videos" /></a>
 </p>
 
@@ -128,29 +128,29 @@ I still can't write a for-loop from memory. Claude doesn't seem to mind.
   <img src="assets/headings/fun-en-light.svg" alt="Built for fun" width="100%">
 </picture>
 
-Nobody asked for these, which is the point. The [playground](https://aliceljy.github.io/playground/) has a whole shelf of them; here are ten, cats first.
+Nobody asked for these, which is the point. The [playground](https://play.aliceljy.xyz/) has a whole shelf of them; here are ten, cats first.
 
 <!-- showcase -->
 <table>
 <tr>
-<td width="50%"><a href="https://aliceljy.github.io/playground/fish-heist/"><img src="assets/showcase/fish-heist-en.svg" alt="Dried Fish Heist" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/bun-poke/"><img src="assets/showcase/bun-poke-en.svg" alt="Poke the Custard Bun" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/fish-heist/"><img src="assets/showcase/fish-heist-en.svg" alt="Dried Fish Heist" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/bun-poke/"><img src="assets/showcase/bun-poke-en.svg" alt="Poke the Custard Bun" width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://aliceljy.github.io/playground/lumao/"><img src="assets/showcase/lumao-en.svg" alt="Fur All Over My Hand" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/sanhua-bath/"><img src="assets/showcase/sanhua-bath-en.svg" alt="Cats Don't Want a Bath" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/lumao/"><img src="assets/showcase/lumao-en.svg" alt="Fur All Over My Hand" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/sanhua-bath/"><img src="assets/showcase/sanhua-bath-en.svg" alt="Cats Don't Want a Bath" width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://aliceljy.github.io/playground/xiaoju-4am/"><img src="assets/showcase/xiaoju-4am-en.svg" alt="Xiaoju at 4 AM" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/xiaoju-racing/"><img src="assets/showcase/xiaoju-racing-en.svg" alt="Xiaoju Racing" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/xiaoju-4am/"><img src="assets/showcase/xiaoju-4am-en.svg" alt="Xiaoju at 4 AM" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/xiaoju-racing/"><img src="assets/showcase/xiaoju-racing-en.svg" alt="Xiaoju Racing" width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://aliceljy.github.io/playground/gummy-bears/"><img src="assets/showcase/gummy-bears-en.svg" alt="Gummy Bears" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/qilou-rain/"><img src="assets/showcase/qilou-rain-en.svg" alt="Qilou Rain" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/gummy-bears/"><img src="assets/showcase/gummy-bears-en.svg" alt="Gummy Bears" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/qilou-rain/"><img src="assets/showcase/qilou-rain-en.svg" alt="Qilou Rain" width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://aliceljy.github.io/playground/thirteen-hongs/"><img src="assets/showcase/thirteen-hongs-en.svg" alt="Thirteen Hongs, c. 1805" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/sky-citadel/"><img src="assets/showcase/sky-citadel-en.svg" alt="Sky Citadel" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/thirteen-hongs/"><img src="assets/showcase/thirteen-hongs-en.svg" alt="Thirteen Hongs, c. 1805" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/sky-citadel/"><img src="assets/showcase/sky-citadel-en.svg" alt="Sky Citadel" width="100%"></a></td>
 </tr>
 </table>
 <!-- /showcase -->
@@ -281,7 +281,7 @@ Memory is know-*what*. This layer is know-*how*: recipes, methods and skills the
 
 | | |
 |---|---|
-| [playground](https://github.com/AliceLJY/playground) · [play](https://aliceljy.github.io/playground/) | One repo, one Pages site: games, 3D exhibits and behind-the-scenes replays, 50+ pieces and counting. Bat a white-robed puppet back into a Yingge orchestra pit, sort herbs by their four natures, swat cockroaches with a flip-flop in a rainy Guangzhou alley. |
+| [playground](https://github.com/AliceLJY/playground) · [play](https://play.aliceljy.xyz/) | One repo, one Pages site: games, 3D exhibits and behind-the-scenes replays, 50+ pieces and counting. Bat a white-robed puppet back into a Yingge orchestra pit, sort herbs by their four natures, swat cockroaches with a flip-flop in a rainy Guangzhou alley. |
 | [copium](https://github.com/AliceLJY/copium) | COPIUM Anxiety ER — a cyberpunk emergency room for anxiety. Walk in panicked, walk out laughing. |
 | [cobbler](https://github.com/AliceLJY/cobbler) | My Claude Code Buddy robot, discontinued 18 days after she hatched — resurrected. Her nest on the Mac mini sends a "this day N months ago" card, a book and a wiki page every morning. |
 | [drug-mystery-desk](https://github.com/AliceLJY/drug-mystery-desk) | 药研悬案局 — a detective game set inside clinical-trial fraud. Codex started it as an evidence notebook; Minis (my ChatGPT) rebuilt it into the game, all on the ChatGPT Apps platform. Only a complete evidence chain closes a case. |

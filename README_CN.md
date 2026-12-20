@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="README.md"><img src="https://img.shields.io/badge/English-read_in_English-FF6B9D?style=for-the-badge" alt="English" /></a>
-  <a href="https://aliceljy.github.io"><img src="https://img.shields.io/badge/主页-aliceljy.github.io-3B82F6?style=for-the-badge" alt="个人主页" /></a>
-  <a href="https://aliceljy.github.io/playground/"><img src="https://img.shields.io/badge/玩一下-playground-84CC16?style=for-the-badge" alt="playground" /></a>
+  <a href="https://aliceljy.xyz"><img src="https://img.shields.io/badge/主页-aliceljy.xyz-3B82F6?style=for-the-badge" alt="个人主页" /></a>
+  <a href="https://play.aliceljy.xyz/"><img src="https://img.shields.io/badge/玩一下-playground-84CC16?style=for-the-badge" alt="playground" /></a>
   <a href="#videos"><img src="https://img.shields.io/badge/视频-看短片-FF0000?style=for-the-badge" alt="视频" /></a>
 </p>
 
@@ -128,29 +128,29 @@
   <img src="assets/headings/fun-zh-light.svg" alt="做着玩的" width="100%">
 </picture>
 
-没人要求做这些，这正是重点。[playground](https://aliceljy.github.io/playground/) 里还有一整架，这里先放十个，猫排前面。
+没人要求做这些，这正是重点。[playground](https://play.aliceljy.xyz/) 里还有一整架，这里先放十个，猫排前面。
 
 <!-- showcase -->
 <table>
 <tr>
-<td width="50%"><a href="https://aliceljy.github.io/playground/fish-heist/"><img src="assets/showcase/fish-heist-zh.svg" alt="偷鱼干" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/bun-poke/"><img src="assets/showcase/bun-poke-zh.svg" alt="戳流沙包" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/fish-heist/"><img src="assets/showcase/fish-heist-zh.svg" alt="偷鱼干" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/bun-poke/"><img src="assets/showcase/bun-poke-zh.svg" alt="戳流沙包" width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://aliceljy.github.io/playground/lumao/"><img src="assets/showcase/lumao-zh.svg" alt="撸猫撸了一手毛" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/sanhua-bath/"><img src="assets/showcase/sanhua-bath-zh.svg" alt="猫猫不想洗澡" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/lumao/"><img src="assets/showcase/lumao-zh.svg" alt="撸猫撸了一手毛" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/sanhua-bath/"><img src="assets/showcase/sanhua-bath-zh.svg" alt="猫猫不想洗澡" width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://aliceljy.github.io/playground/xiaoju-4am/"><img src="assets/showcase/xiaoju-4am-zh.svg" alt="小橘四点要饭" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/xiaoju-racing/"><img src="assets/showcase/xiaoju-racing-zh.svg" alt="小橘飞车" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/xiaoju-4am/"><img src="assets/showcase/xiaoju-4am-zh.svg" alt="小橘四点要饭" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/xiaoju-racing/"><img src="assets/showcase/xiaoju-racing-zh.svg" alt="小橘飞车" width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://aliceljy.github.io/playground/gummy-bears/"><img src="assets/showcase/gummy-bears-zh.svg" alt="软糖熊" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/qilou-rain/"><img src="assets/showcase/qilou-rain-zh.svg" alt="骑楼雨夜" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/gummy-bears/"><img src="assets/showcase/gummy-bears-zh.svg" alt="软糖熊" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/qilou-rain/"><img src="assets/showcase/qilou-rain-zh.svg" alt="骑楼雨夜" width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://aliceljy.github.io/playground/thirteen-hongs/"><img src="assets/showcase/thirteen-hongs-zh.svg" alt="十三行江岸" width="100%"></a></td>
-<td width="50%"><a href="https://aliceljy.github.io/playground/sky-citadel/"><img src="assets/showcase/sky-citadel-zh.svg" alt="浮空之城" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/thirteen-hongs/"><img src="assets/showcase/thirteen-hongs-zh.svg" alt="十三行江岸" width="100%"></a></td>
+<td width="50%"><a href="https://play.aliceljy.xyz/sky-citadel/"><img src="assets/showcase/sky-citadel-zh.svg" alt="浮空之城" width="100%"></a></td>
 </tr>
 </table>
 <!-- /showcase -->
@@ -281,7 +281,7 @@
 
 | | |
 |---|---|
-| [playground](https://github.com/AliceLJY/playground) · [去玩](https://aliceljy.github.io/playground/) | 一个仓、一个 Pages 站点：小游戏、3D 展页和 AI 幕后回放，已经 50 多件，还在加。把白衣木偶打回英歌戏台的乐池、给药材按四气分篮、在下雨的广州小巷里拿人字拖拍蟑螂。 |
+| [playground](https://github.com/AliceLJY/playground) · [去玩](https://play.aliceljy.xyz/) | 一个仓、一个 Pages 站点：小游戏、3D 展页和 AI 幕后回放，已经 50 多件，还在加。把白衣木偶打回英歌戏台的乐池、给药材按四气分篮、在下雨的广州小巷里拿人字拖拍蟑螂。 |
 | [copium](https://github.com/AliceLJY/copium) | COPIUM 焦虑急诊室——披着赛博朋克皮的焦虑释放 App。慌张进，大笑出。 |
 | [cobbler](https://github.com/AliceLJY/cobbler) | 我的 Claude Code Buddy 小机器人，孵出来 18 天就随功能下架了——现在复活了。她的巢在 Mac mini 上，每天早上发一张「N 个月前的今天」卡片、一本书和一页知识库。 |
 | [drug-mystery-desk](https://github.com/AliceLJY/drug-mystery-desk) | 药研悬案局——以临床试验舞弊为题材的探案游戏。Codex 起的头，做成证据笔记本；Minis（我在 ChatGPT 侧的 AI）接手改造成游戏，全程在 ChatGPT Apps 上。只有完整证据链才能结案。 |

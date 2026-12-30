@@ -129,6 +129,8 @@
   <img src="assets/headings/fun-zh-light.svg" alt="做着玩的" width="100%">
 </picture>
 
+<p align="center"><a href="https://play.aliceljy.xyz/paper-house/"><img src="assets/paper-house.jpg" alt="日光纸雕小楼：纸雕的广州骑楼，傍晚、白天、夜里三种光" width="100%"></a><br/><sub><b>正门在这儿。</b>我的 AI 班子住在里面，谁在忙、谁在歇都是真的。把一楼的蒸笼拖上楼，就有人吃到点心。画和代码都是 Gemini 做的。</sub></p>
+
 没人要求做这些，这正是重点。[playground](https://play.aliceljy.xyz/) 里还有一整架，这里先放十个，猫排前面。
 
 <!-- showcase -->
@@ -375,7 +377,7 @@
 
 <a id="songs"></a>
 <p align="center">
-  <b>歌</b>：12 月起开始和 AI 一起写歌。去<a href="https://play.aliceljy.xyz/ai-office/#ktv">像素办公室的 K 房</a>点一首，<br/>
+  <b>歌</b>：12 月起开始和 AI 一起写歌。去<a href="https://play.aliceljy.xyz/paper-house/#ktv">纸雕小楼的二楼</a>点一首，<br/>
   或者看<a href="https://youtube.com/shorts/_-v5jFK7JII">《欲言又止》的 MV</a>，这首粤语歌是我自己唱的。
 </p>
 

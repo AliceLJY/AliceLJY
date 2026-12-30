@@ -129,6 +129,8 @@ I still can't write a for-loop from memory. Claude doesn't seem to mind.
   <img src="assets/headings/fun-en-light.svg" alt="Built for fun" width="100%">
 </picture>
 
+<p align="center"><a href="https://play.aliceljy.xyz/paper-house/"><img src="assets/paper-house.jpg" alt="Sunlit Paper House: a cut-paper Guangzhou arcade house at dusk, by day and at night" width="100%"></a><br/><sub><b>The front door.</b> The crew lives here, busy or resting for real. Drag the steaming basket upstairs and someone gets dim sum. Drawn and coded by Gemini.</sub></p>
+
 Nobody asked for these, which is the point. The [playground](https://play.aliceljy.xyz/) has a whole shelf of them; here are ten, cats first.
 
 <!-- showcase -->
@@ -375,7 +377,7 @@ A full year before the rest. A non-coder's first "I made a thing." We don't talk
 
 <a id="songs"></a>
 <p align="center">
-  <b>Songs</b> — new this December, written with AI. Tap one in the <a href="https://play.aliceljy.xyz/ai-office/#ktv">pixel office's karaoke room</a>,<br/>
+  <b>Songs</b> — new this December, written with AI. Tap one on the second floor of the <a href="https://play.aliceljy.xyz/paper-house/#ktv">paper house</a>,<br/>
   or watch the <a href="https://youtube.com/shorts/_-v5jFK7JII">music video for 欲言又止</a>, the Cantonese one I sing myself.
 </p>
 

@@ -48,6 +48,7 @@
 - **Sep 2026** — The OpenClaw chapter closes on the 14th; my OpenClaw repos are archived as a record. A week later Claude Code and Codex leave my Telegram bridges for the official Remote Control. Same month, the playground opens: things built purely for fun.
 - **Oct 2026** — Grok pulls up a chair at the review table. Codex nearly left mid-month, then stayed. My prompt folder grows up into a real system with a front desk and a bouncer (see the Arsenal).
 - **Nov 2026** — A month of Codex batch images eats the VPN's monthly traffic, so pictures move to ChatGPT on the web — which is now its only job; judgement calls go to AGY. Grok's subscription runs out in December, so it's quietly packing up its chair.
+- **Dec 2026** — Codex, ChatGPT and Grok go off shift as their subscriptions run out. The sites move to a domain of my own. And I start writing songs: tunes passed back and forth with Claude, who does the arranging. The first, 欲言又止, began as a 77-second erhu piece and is now a Cantonese song I sing myself.
 
 </details>
 <!-- /text:timeline -->
@@ -370,6 +371,12 @@ A full year before the rest. A non-coder's first "I made a thing." We don't talk
   <a href="https://www.douyin.com/user/MS4wLjABAAAAfzWX8-FGPOx7_w2xdXnWIpAZgzHqoMOeUtorJJrOTMW-BC1Gk0wWdk3-o_VqcPZ2">Douyin</a> ·
   <a href="https://v.kuaishou.com/KRDDP5wa">Kuaishou</a> ·
   WeChat Channels「睿智的雌雄同体」
+</p>
+
+<a id="songs"></a>
+<p align="center">
+  <b>Songs</b> — new this December, written with AI. Tap one in the <a href="https://play.aliceljy.xyz/ai-office/#ktv">pixel office's karaoke room</a>,<br/>
+  or watch the <a href="https://youtube.com/shorts/_-v5jFK7JII">music video for 欲言又止</a>, the Cantonese one I sing myself.
 </p>
 
 <a id="wechat"></a>

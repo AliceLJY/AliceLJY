@@ -48,6 +48,7 @@
 - **2026.09** — 14 号，OpenClaw 这一章合上了，我自己的 OpenClaw 相关仓库归档留作记录。一周后 Claude Code 和 Codex 也从 Telegram 桥上撤下，改走官方远程。同月 playground 开张：专门放纯粹因为好玩才做的东西。
 - **2026.10** — Grok 也搬了把椅子，坐上了互审桌。Codex 月中差点走人，最后留下了。我的提示词文件夹长大成了一套正经系统，有前台、有保安（见弹药库）。
 - **2026.11** — Codex 一个月的批量出图把 VPN 月流量吃光了，画图改走网页版 ChatGPT——这也成了它唯一的活儿，纯判断交给 AGY。Grok 的订阅十二月到期，已经在悄悄收拾椅子了。
+- **2026.12** — 订阅陆续到期，Codex、网页版 ChatGPT 和 Grok 都下了班。网页搬到了自己的域名。然后我开始写歌：旋律我和 Claude 你一句我一句地接，编配归它。第一首《欲言又止》，从 77 秒的二胡短曲，长成了一首我自己唱的粤语歌。
 
 </details>
 <!-- /text:timeline -->
@@ -370,6 +371,12 @@
   <a href="https://www.douyin.com/user/MS4wLjABAAAAfzWX8-FGPOx7_w2xdXnWIpAZgzHqoMOeUtorJJrOTMW-BC1Gk0wWdk3-o_VqcPZ2">抖音</a> ·
   <a href="https://v.kuaishou.com/KRDDP5wa">快手</a> ·
   视频号「睿智的雌雄同体」
+</p>
+
+<a id="songs"></a>
+<p align="center">
+  <b>歌</b>：12 月起开始和 AI 一起写歌。去<a href="https://play.aliceljy.xyz/ai-office/#ktv">像素办公室的 K 房</a>点一首，<br/>
+  或者看<a href="https://youtube.com/shorts/_-v5jFK7JII">《欲言又止》的 MV</a>，这首粤语歌是我自己唱的。
 </p>
 
 <a id="wechat"></a>
